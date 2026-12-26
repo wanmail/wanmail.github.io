@@ -153,7 +153,7 @@ VLAN 划分二层广播域，主机根据路由表判断是直接交付还是发
 
 这种方式适合网络权限相近、相对稳定的一组服务。代价是要同时维护[调度约束](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/#example-use-cases)和网络策略。扩容、升级或故障替换时，新节点要继承正确的调度限制和安全组，还得预留足够的容量接收迁移过来的 Pod。一旦其他业务也能调度进来，就可能一并获得支付访问权限。
 
-### 用 Service Mesh 实现跨区域的 Pod 级访问控制
+### Service Mesh 完成跨环境服务级隔离
 
 沿用图 5 的业务关系，假设商户区（Merchant）和支付区（Payment）各有一个 Kubernetes 集群。平时，商户区通过域名访问支付区的 Ingress 或网关。如果需要把访问控制从区域入口细化到两端的 Pod，可以让两个区域的相关工作负载接入同一套 Service Mesh（服务网格）。
 
