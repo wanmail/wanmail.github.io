@@ -1,0 +1,27 @@
+.post-content{overflow-wrap:anywhere;line-height:1.85}
+.post-content p,.post-content li{line-height:1.85}
+.post-content h2,.post-content h3{line-height:1.45;margin-top:1.38em;font-weight:600;letter-spacing:normal}
+.post-content img{display:block;width:100%;max-width:610px;height:auto;margin:24px auto}
+.post-content table{font-size:16px;line-height:1.6}
+.post-content table th{background:#15354b;color:#fff}
+.post-content td{vertical-align:top}
+@media screen and (max-width:700px){
+.post-title{line-height:1.3;font-size:30px}
+.post-content h2{font-size:24px}
+.post-content h3{font-size:20px}
+.post-content table,.post-content tbody,.post-content tr,.post-content td{display:block;width:auto;border:0}
+.post-content thead{position:absolute;clip-path:inset(100%);height:1px;overflow:hidden;width:1px}
+.post-content tr{border:1px solid #d4e4e1;margin:0 0 16px;border-radius:7px;overflow:hidden}
+.post-content td{padding:10px 14px}
+.post-content td+td{border-top:1px solid #d6e0e2}
+.post-content td:first-child{background:#15354b;color:white;font-weight:600}
+.post-content td+td:before{display:block;font-size:14px;color:#075c54;font-weight:600}
+.post-content table:nth-of-type(1) td:nth-child(2):before{content:"状态查询 10.20.1.10:443"}
+.post-content table:nth-of-type(1) td:nth-child(3):before{content:"支付受理 10.20.1.20:443"}
+.post-content table:nth-of-type(2) td:nth-child(2):before{content:"主要解决的问题"}
+.post-content table:nth-of-type(2) td:nth-child(3):before{content:"常用方式"}
+.post-content table:nth-of-type(3) td:nth-child(2):before{content:"出口能看到什么"}
+.post-content table:nth-of-type(3) td:nth-child(3):before{content:"适用范围与限制"}
+.post-content table:nth-of-type(4) td:nth-child(2):before{content:"优先采用"}
+.post-content table:nth-of-type(4) td:nth-child(3):before{content:"什么时候补充其他控制"}
+}
