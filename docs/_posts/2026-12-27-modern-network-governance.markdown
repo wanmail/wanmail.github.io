@@ -2,7 +2,7 @@
 layout: post
 title: "现代网络架构演进和安全治理"
 date: 2026-12-27 00:00:00 +0800
-description: "防火墙规则一条没改，商户后台怎么就能连到扣款接口了？当源 IP 难以代表调用方、同一个 IP 和端口又承载多个服务时，如何按服务管理入向和出向权限？"
+description: "从机房到混合云，再到容器化，源 IP 越来越难代表调用方，多个服务又共用同一个七层入口。如何按业务分区、按服务控制访问？用 8 张架构图对比简单网络和复杂网络的策略选择与拦截位置。"
 categories: ["网络架构", "网络安全", "混合云", "Kubernetes", "PCI DSS"]
 permalink: /posts/modern-network-governance/
 ---
