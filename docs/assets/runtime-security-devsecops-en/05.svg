@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1440" viewBox="0 0 900 1200" role="img">
+<rect x="0" y="0" width="900" height="1200" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="900" height="11" rx="0" fill="#112f47" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="562.5" height="11" rx="0" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="36" y="60" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="700">DevSecOps   /   Runtime security</text>
+<text x="735" y="60" text-anchor="end" fill="#465f74" font-family="Arial, sans-serif" font-size="22.0" font-weight="600">LLM review</text>
+<text x="864" y="60" text-anchor="end" fill="#112f47" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">05 / 08</text>
+<text x="34" y="129" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="43.0" font-weight="700">What can an LLM flag in review?</text>
+<text x="36" y="177" text-anchor="start" fill="#465f74" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Look for changes to dependencies, access and monitoring.</text>
+<rect x="36" y="213" width="828" height="221" rx="10" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<image x="57" y="234" width="43" height="43" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNDhweCIgaGVpZ2h0PSI0OHB4IiB2aWV3Qm94PSIwIDAgNDggNDgiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICA8dGl0bGU+SWNvbi1SZXNvdXJjZS9HZW5lcmFsLVJlc291cmNlL1Jlc19Tb3VyY2UtQ29kZV80OF9MaWdodDwvdGl0bGU+CiAgICA8ZyBpZD0iSWNvbi1SZXNvdXJjZS9HZW5lcmFsLVJlc291cmNlL1Jlc19Tb3VyY2UtQ29kZV80OCIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIGZpbGw9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCI+CiAgICAgICAgPHBhdGggZD0iTTI1LjA1MTgsMTkuNjg0IEwyNi45NDc4LDIwLjMxNyBMMjIuOTQ3OCwzMi4zMTcgTDIxLjA1MTgsMzEuNjg0IEwyNS4wNTE4LDE5LjY4NCBaIE0zNC42MjQ4LDI1LjIyIEMzNC44NjI4LDI1LjQwOSAzNC45OTk4LDI1LjY5NyAzNC45OTk4LDI2IEMzNC45OTk4LDI2LjMwNCAzNC44NjI4LDI2LjU5MiAzNC42MjQ4LDI2Ljc4MSBMMjkuNjI0OCwzMC43ODEgTDI4LjM3NDgsMjkuMjIgTDMyLjM5OTgsMjYgTDI4LjM3NDgsMjIuNzgxIEwyOS42MjQ4LDIxLjIyIEwzNC42MjQ4LDI1LjIyIFogTTE5LjYyNDgsMjIuNzgxIEwxNS42MDA4LDI2IEwxOS42MjQ4LDI5LjIyIEwxOC4zNzQ4LDMwLjc4MSBMMTMuMzc0OCwyNi43ODEgQzEzLjEzNzgsMjYuNTkyIDEyLjk5OTgsMjYuMzA0IDEyLjk5OTgsMjYgQzEyLjk5OTgsMjUuNjk3IDEzLjEzNzgsMjUuNDA5IDEzLjM3NDgsMjUuMjIgTDE4LjM3NDgsMjEuMjIgTDE5LjYyNDgsMjIuNzgxIFogTTkuOTk5OCw0NCBMMTAuMDA2OCw0IEwyNy45OTk4LDQgTDI3Ljk5OTgsMTMgQzI3Ljk5OTgsMTMuNTUyIDI4LjQ0NzgsMTQgMjguOTk5OCwxNCBMMzcuOTk5OCwxNCBMMzcuOTk5OCw0NCBMOS45OTk4LDQ0IFogTTI5Ljk5OTgsNS40MTQgTDM2LjU4NTgsMTIgTDI5Ljk5OTgsMTIgTDI5Ljk5OTgsNS40MTQgWiBNMzkuNzA2OCwxMi4yOTMgTDI5LjcwNjgsMi4yOTMgQzI5LjUxOTgsMi4xMDUgMjkuMjY1OCwyIDI4Ljk5OTgsMiBMOS45OTk4LDIgQzguODIyOCwyIDcuOTk5OCwyLjgyMiA3Ljk5OTgsNCBMNy45OTk4LDQ0IEM3Ljk5OTgsNDUuMTQgOC44NTk4LDQ2IDkuOTk5OCw0NiBMMzcuOTk5OCw0NiBDMzkuMTQwOCw0NiAzOS45OTk4LDQ1LjE0IDM5Ljk5OTgsNDQgTDM5Ljk5OTgsMTMgQzM5Ljk5OTgsMTIuNzM0IDM5Ljg5NDgsMTIuNDggMzkuNzA2OCwxMi4yOTMgTDM5LjcwNjgsMTIuMjkzIFoiIGlkPSJGaWxsLTEiIGZpbGw9IiMyMzJGM0QiPjwvcGF0aD4KICAgIDwvZz4KPC9zdmc+" />
+<text x="117" y="266" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.7" font-weight="700">Input   /   Sanitized diffs, manifests and existing policies</text>
+<text x="59" y="319" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">“Find changed dependencies, resources and sensitive endpoints.</text>
+<text x="80" y="360" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Which grants are obsolete? What needs monitoring?</text>
+<text x="80" y="402" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Cite the code, suggest checks and flag uncertainties.”</text>
+<path d="M450 436V466" stroke="#465f74" stroke-width="2.5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M450 474l-7 -12h14Z" fill="#465f74" />
+<text x="36" y="514" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="26.4" font-weight="700">The service adds bulk exports. What changes?</text>
+<rect x="36" y="538" width="828" height="57" rx="8" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text x="56" y="575" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">Possible change</text>
+<text x="425" y="575" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">Question for review</text>
+<rect x="36" y="598" width="828" height="63" rx="5" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="56" y="639" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Removed service call</text>
+<path d="M355 631H383" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M393 631l-14 -7v14Z" fill="#465f74" />
+<text x="425" y="639" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Does a monthly job still need it?</text>
+<rect x="36" y="663" width="828" height="63" rx="5" fill="#ffffff" stroke="none" stroke-width="1.7" />
+<text x="56" y="704" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Order updates removed</text>
+<path d="M355 696H383" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M393 696l-14 -7v14Z" fill="#465f74" />
+<text x="425" y="704" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="20.1" font-weight="600">Can the database user be read-only?</text>
+<rect x="36" y="728" width="828" height="63" rx="5" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="56" y="769" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Queue notification added</text>
+<path d="M355 761H383" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M393 761l-14 -7v14Z" fill="#465f74" />
+<text x="425" y="769" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Can it send to just one queue?</text>
+<rect x="36" y="793" width="828" height="63" rx="5" fill="#ffffff" stroke="none" stroke-width="1.7" />
+<text x="56" y="834" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="22.0" font-weight="400">New bulk export endpoint</text>
+<path d="M355 826H383" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M393 826l-14 -7v14Z" fill="#465f74" />
+<text x="425" y="834" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="21.9" font-weight="600">Are access and export volume checked?</text>
+<rect x="36" y="858" width="828" height="63" rx="5" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="56" y="899" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Input affects a file path</text>
+<path d="M355 891H383" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M393 891l-14 -7v14Z" fill="#465f74" />
+<text x="425" y="899" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="19.0" font-weight="600">Is the path safe? Where can the process write?</text>
+<rect x="36" y="946" width="828" height="72" rx="9" fill="#fff1e3" stroke="none" stroke-width="1.7" />
+<text x="55" y="991" text-anchor="start" fill="#914410" font-family="Arial, sans-serif" font-size="21.6" font-weight="700">Verify deployment settings, framework calls and infrequent jobs.</text>
+<rect x="34" y="1049" width="832" height="122" rx="10" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text x="59" y="1098" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="29.0" font-weight="700">Turn verified needs into policy and tests.</text>
+<text x="59" y="1142" text-anchor="start" fill="#cee6ef" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Allow reads and notifications. Block updates. Alert on large exports.</text>
+</svg>

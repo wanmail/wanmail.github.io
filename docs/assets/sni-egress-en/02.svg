@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect x="0" y="0" width="1080" height="1440" fill="#f4f8f9" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="244" fill="#092738" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="10" fill="#64e4c7" stroke="none" rx="0" stroke-width="2" />
+<text x="48" y="63" font-family="Arial, sans-serif" font-size="28.0" font-weight="700" fill="#64e4c7" text-anchor="start">Layer 7 security   /   Egress controls</text>
+<text x="1034" y="63" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="27" font-weight="700" fill="#bde1f4" text-anchor="end">wanmail     02  /  06</text>
+<text x="44" y="148" font-family="Arial, sans-serif" font-size="57.0" font-weight="700" fill="#ffffff" text-anchor="start">Three ways to control HTTPS egress</text>
+<text x="47" y="209" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#cce2ee" text-anchor="start">Which destination can each control verify, and at what cost?</text>
+<rect x="44" y="271" width="992" height="296" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="46" y="273" width="988" height="86" fill="#edf3fa" stroke="none" rx="18" stroke-width="2" />
+<rect x="46" y="329" width="988" height="30" fill="#edf3fa" stroke="none" rx="0" stroke-width="2" />
+<rect x="69" y="289" width="76" height="52" fill="#22599a" stroke="none" rx="10" stroke-width="2" />
+<text x="107.0" y="324.88" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+<text x="166" y="331" font-family="Arial, sans-serif" font-size="33.7" font-weight="700" fill="#112e46" text-anchor="start">Explicit proxy</text>
+<text x="1005" y="329" font-family="Arial, sans-serif" font-size="32.0" font-weight="700" fill="#22599a" text-anchor="end">CONNECT tunnel only</text>
+<text x="71" y="412" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="start">Check</text>
+<text x="194" y="412" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">Proxy checks the name, resolves it and connects.</text>
+<text x="71" y="472" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="start">Limit</text>
+<text x="194" y="472" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">The tunnel hides the encrypted HTTP Host.</text>
+<text x="71" y="532" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="start">Cost</text>
+<text x="194" y="532" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">Configure clients, block direct access and plan for failover.</text>
+<rect x="44" y="590" width="992" height="296" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="46" y="592" width="988" height="86" fill="#e4f6ef" stroke="none" rx="18" stroke-width="2" />
+<rect x="46" y="648" width="988" height="30" fill="#e4f6ef" stroke="none" rx="0" stroke-width="2" />
+<rect x="69" y="608" width="76" height="52" fill="#007767" stroke="none" rx="10" stroke-width="2" />
+<text x="107.0" y="643.88" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
+<text x="166" y="650" font-family="Arial, sans-serif" font-size="40.0" font-weight="700" fill="#112e46" text-anchor="start">SNI filter</text>
+<text x="1005" y="648" font-family="Arial, sans-serif" font-size="29.9" font-weight="700" fill="#007767" text-anchor="end">Use an existing SNI-aware firewall</text>
+<text x="71" y="731" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#007767" text-anchor="start">Check</text>
+<text x="194" y="731" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">Reject handshakes naming an unapproved site.</text>
+<text x="71" y="791" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#007767" text-anchor="start">Limit</text>
+<text x="194" y="791" font-family="Arial, sans-serif" font-size="27.7" font-weight="400" fill="#112e46" text-anchor="start">The client supplies SNI. It cannot prove server identity.</text>
+<text x="71" y="851" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#007767" text-anchor="start">Cost</text>
+<text x="194" y="851" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">No CA rollout. Plan for missing SNI.</text>
+<rect x="44" y="909" width="992" height="296" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="46" y="911" width="988" height="86" fill="#fff1d6" stroke="none" rx="18" stroke-width="2" />
+<rect x="46" y="967" width="988" height="30" fill="#fff1d6" stroke="none" rx="0" stroke-width="2" />
+<rect x="69" y="927" width="76" height="52" fill="#94611c" stroke="none" rx="10" stroke-width="2" />
+<text x="107.0" y="962.88" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
+<text x="166" y="969" font-family="Arial, sans-serif" font-size="40.0" font-weight="700" fill="#112e46" text-anchor="start">TLS inspection</text>
+<text x="1005" y="967" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#94611c" text-anchor="end">Two TLS sessions</text>
+<text x="71" y="1050" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#94611c" text-anchor="start">Check</text>
+<text x="194" y="1050" font-family="Arial, sans-serif" font-size="30.8" font-weight="400" fill="#112e46" text-anchor="start">Verify the server. Check Host or :authority per request.</text>
+<text x="71" y="1110" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#94611c" text-anchor="start">Cost</text>
+<text x="194" y="1110" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">Manage client trust, signing keys and capacity.</text>
+<text x="71" y="1170" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#94611c" text-anchor="start">Risk</text>
+<text x="194" y="1170" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="start">Pinned certificates and mTLS can cause failures.</text>
+<rect x="42" y="1240" width="996" height="154" fill="#112e46" stroke="none" rx="22" stroke-width="2" />
+<rect x="42" y="1279" width="7" height="72" fill="#64e4c7" stroke="none" rx="3" stroke-width="2" />
+<text x="76" y="1303" font-family="Arial, sans-serif" font-size="37.0" font-weight="700" fill="#ffffff" text-anchor="start">SNI filters connections. HTTP requests stay hidden.</text>
+<text x="76" y="1356" font-family="Arial, sans-serif" font-size="27.3" font-weight="400" fill="#d1e7ef" text-anchor="start">An explicit proxy can inspect TLS too. For one site, consider a fixed upstream.</text>
+</svg>

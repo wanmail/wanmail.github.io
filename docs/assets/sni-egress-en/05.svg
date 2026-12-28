@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect x="0" y="0" width="1080" height="1440" fill="#f7fafc" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="11" fill="#007767" stroke="none" rx="0" stroke-width="2" />
+<text x="49" y="71" font-family="Arial, sans-serif" font-size="25.0" font-weight="700" fill="#007767" text-anchor="start">Network security   /   Layer 7 egress</text>
+<text x="1030" y="71" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="26" font-weight="700" fill="#112e46" text-anchor="end">05   /   06</text>
+<text x="46" y="156" font-family="Arial, sans-serif" font-size="53.0" font-weight="700" fill="#112e46" text-anchor="start">Where did the certificate come from?</text>
+<text x="48" y="218" font-family="Arial, sans-serif" font-size="30.0" font-weight="400" fill="#425c70" text-anchor="start">Cisco Secure Firewall 7.6   /   Active probing on a cache miss</text>
+<rect x="45" y="264" width="242" height="143" fill="#ffffff" stroke="#cadae4" rx="18" stroke-width="2" />
+<g transform="translate(134,276)" fill="none" stroke="#007767" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 3L59 18V48L32 63L5 48V18ZM5 18L32 34L59 18M32 34V63M18 11L46 25" />
+</g>
+<text x="166" y="382" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#112e46" text-anchor="middle">Client</text>
+<path d="M166,407 L166,1196" fill="none" stroke="#cadae4" stroke-width="4" stroke-dasharray="9,9" />
+<rect x="419" y="264" width="242" height="143" fill="#ffffff" stroke="#cadae4" rx="18" stroke-width="2" />
+<g transform="translate(508,276)" fill="none" stroke="#22599a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M2 9H62V55H2ZM2 24H62M2 40H62M20 9V24M44 9V24M32 24V40M20 40V55M44 40V55" />
+</g>
+<text x="540" y="382" font-family="Arial, sans-serif" font-size="29.7" font-weight="700" fill="#112e46" text-anchor="middle">Egress firewall</text>
+<path d="M540,407 L540,1196" fill="none" stroke="#cadae4" stroke-width="4" stroke-dasharray="9,9" />
+<rect x="793" y="264" width="242" height="143" fill="#ffffff" stroke="#cadae4" rx="18" stroke-width="2" />
+<g transform="translate(882,276)" fill="none" stroke="#007767" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<rect x="5" y="7" width="54" height="20" rx="4" /><rect x="5" y="37" width="54" height="20" rx="4" /><path d="M15 17H20M15 47H20M32 17H48M32 47H48" />
+</g>
+<text x="914" y="382" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#112e46" text-anchor="middle">Server</text>
+<path d="M914,407 L914,1196" fill="none" stroke="#cadae4" stroke-width="4" stroke-dasharray="9,9" />
+<text x="351" y="466" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#007767" text-anchor="middle">1   TLS 1.3 ClientHello</text>
+<text x="351" y="512" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="27" font-weight="400" fill="#425c70" text-anchor="middle">SNI = api.xxx.test</text>
+<path d="M166,538 L539,538" fill="none" stroke="#007767" stroke-width="5" stroke-dasharray="none" />
+<path d="M525 528v20l17 -10Z" fill="#007767" />
+<rect x="316" y="574" width="448" height="81" fill="#edf3fa" stroke="#cadae4" rx="18" stroke-width="2" />
+<text x="540" y="626" font-family="Arial, sans-serif" font-size="24.6" font-weight="700" fill="#22599a" text-anchor="middle">2   Cache miss. Hold the handshake.</text>
+<text x="725" y="719" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#22599a" text-anchor="middle">3   TLS 1.2 probe</text>
+<path d="M540,745 L912,745" fill="none" stroke="#22599a" stroke-width="5" stroke-dasharray="none" />
+<path d="M898 735v20l17 -10Z" fill="#22599a" />
+<text x="725" y="809" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#22599a" text-anchor="middle">4   Server certificate</text>
+<path d="M914,837 L542,837" fill="none" stroke="#22599a" stroke-width="5" stroke-dasharray="none" />
+<path d="M542 837l19 -12v24Z" fill="#22599a" />
+<rect x="292" y="880" width="496" height="114" fill="#edf3fa" stroke="#cadae4" rx="18" stroke-width="2" />
+<text x="540" y="925" font-family="Arial, sans-serif" font-size="28.8" font-weight="700" fill="#22599a" text-anchor="middle">5   End probe and cache result</text>
+<text x="540" y="969" font-family="Arial, sans-serif" font-size="26.0" font-weight="400" fill="#425c70" text-anchor="middle">Apply policy to the original flow</text>
+<text x="540" y="1077" font-family="Arial, sans-serif" font-size="27.5" font-weight="700" fill="#007767" text-anchor="middle">6   Continue the original TLS 1.3 handshake if allowed</text>
+<path d="M166,1112 L912,1112" fill="none" stroke="#007767" stroke-width="5" stroke-dasharray="none" />
+<path d="M898 1102v20l17 -10Z" fill="#007767" />
+<text x="540" y="1174" font-family="Arial, sans-serif" font-size="25.4" font-weight="400" fill="#425c70" text-anchor="middle">The original connection's certificate stays encrypted</text>
+<rect x="44" y="1245" width="992" height="153" fill="#112e46" stroke="none" rx="18" stroke-width="2" />
+<text x="78" y="1306" font-family="Arial, sans-serif" font-size="33.8" font-weight="700" fill="#ffffff" text-anchor="start">The probe retrieves a different session's certificate.</text>
+<text x="78" y="1363" font-family="Arial, sans-serif" font-size="25.8" font-weight="400" fill="#c9e5ed" text-anchor="start">A cache hit can reuse old evidence. Probing cannot reveal the original HTTP Host.</text>
+</svg>

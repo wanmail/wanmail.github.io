@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect x="0" y="0" width="1080" height="1440" fill="#f4f8f9" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="244" fill="#092738" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="10" fill="#64e4c7" stroke="none" rx="0" stroke-width="2" />
+<text x="48" y="63" font-family="Arial, sans-serif" font-size="28.0" font-weight="700" fill="#64e4c7" text-anchor="start">Layer 7 security   /   Domain fronting</text>
+<text x="1034" y="63" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="27" font-weight="700" fill="#bde1f4" text-anchor="end">wanmail     04  /  06</text>
+<text x="44" y="148" font-family="Arial, sans-serif" font-size="59.0" font-weight="700" fill="#ffffff" text-anchor="start">Will the CDN forward the request?</text>
+<text x="47" y="209" font-family="Arial, sans-serif" font-size="28.1" font-weight="400" fill="#cce2ee" text-anchor="start">The CDN proves its identity in both cases. Neither tenant needs the other's key.</text>
+<rect x="44" y="272" width="992" height="122" fill="#112e46" stroke="none" rx="18" stroke-width="2" />
+<text x="73" y="317" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#64e4c7" text-anchor="start">C   Normal request with a test hostname</text>
+<text x="73" y="368" font-family="Menlo, monospace" font-size="36" font-weight="700" fill="#ffffff" text-anchor="start">curl -v --http1.1 https://api.xxx.test</text>
+<text x="45" y="460" font-family="Arial, sans-serif" font-size="36.0" font-weight="700" fill="#123247" text-anchor="start">1   Can the firewall tell C and D apart?</text>
+<rect x="44" y="488" width="309" height="62" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="198.5" y="529.86" font-family="Arial, sans-serif" font-size="29.0" font-weight="700" fill="#ffffff" text-anchor="middle">Egress check</text>
+<rect x="355" y="488" width="328" height="62" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="519.0" y="529.86" font-family="Arial, sans-serif" font-size="29.0" font-weight="700" fill="#ffffff" text-anchor="middle">C   Normal</text>
+<rect x="685" y="488" width="351" height="62" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="860.5" y="529.86" font-family="Arial, sans-serif" font-size="26.6" font-weight="700" fill="#ffffff" text-anchor="middle">D   Fronting attempt</text>
+<rect x="44" y="552" width="309" height="62" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="198.5" y="594.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">TLS SNI</text>
+<rect x="355" y="552" width="328" height="62" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="519.0" y="594.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="400" fill="#112e46" text-anchor="middle">api.xxx.test</text>
+<rect x="685" y="552" width="351" height="62" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="860.5" y="594.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="400" fill="#112e46" text-anchor="middle">api.xxx.test</text>
+<rect x="44" y="616" width="309" height="62" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="198.5" y="658.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">Valid certificate</text>
+<rect x="355" y="616" width="328" height="62" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="519.0" y="658.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="middle">Pass</text>
+<rect x="685" y="616" width="351" height="62" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="860.5" y="658.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="middle">Pass</text>
+<rect x="44" y="680" width="309" height="62" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="198.5" y="722.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="700" fill="#112e46" text-anchor="middle">HTTP Host</text>
+<rect x="355" y="680" width="328" height="62" fill="#edf3fa" stroke="none" rx="6" stroke-width="2" />
+<text x="519.0" y="722.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="700" fill="#22599a" text-anchor="middle">api.xxx.test</text>
+<rect x="685" y="680" width="351" height="62" fill="#fcebe6" stroke="none" rx="6" stroke-width="2" />
+<text x="860.5" y="722.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="700" fill="#ae352e" text-anchor="middle">evil.test</text>
+<rect x="44" y="744" width="309" height="62" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="198.5" y="786.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">SNI + certificate</text>
+<rect x="355" y="744" width="328" height="62" fill="#edf3fa" stroke="none" rx="6" stroke-width="2" />
+<text x="519.0" y="786.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="middle">Allow</text>
+<rect x="685" y="744" width="351" height="62" fill="#fcebe6" stroke="none" rx="6" stroke-width="2" />
+<text x="860.5" y="786.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#ae352e" text-anchor="middle">Miss</text>
+<rect x="44" y="808" width="309" height="62" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="198.5" y="850.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">Also check Host</text>
+<rect x="355" y="808" width="328" height="62" fill="#edf3fa" stroke="none" rx="6" stroke-width="2" />
+<text x="519.0" y="850.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="middle">Allow</text>
+<rect x="685" y="808" width="351" height="62" fill="#e4f6ef" stroke="none" rx="6" stroke-width="2" />
+<text x="860.5" y="850.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#006b5a" text-anchor="middle">Block</text>
+<text x="45" y="929" font-family="Arial, sans-serif" font-size="33.3" font-weight="700" fill="#123247" text-anchor="start">2   Once D leaves the enterprise, the CDN decides</text>
+<rect x="406" y="958" width="268" height="58" fill="#112e46" stroke="none" rx="11" stroke-width="2" />
+<text x="540" y="998" font-family="Arial, sans-serif" font-size="32.0" font-weight="700" fill="#ffffff" text-anchor="middle">Shared CDN</text>
+<path d="M406,987 L284,987" fill="none" stroke="#006b5a" stroke-width="4" stroke-dasharray="none" />
+<path d="M284,987 L284,1036" fill="none" stroke="#006b5a" stroke-width="5" stroke-dasharray="none" />
+<path d="M272 1020h24l-12 18Z" fill="#006b5a" />
+<rect x="44" y="1043" width="480" height="121" fill="#e4f6ef" stroke="none" rx="14" stroke-width="2" />
+<text x="284" y="1090" font-family="Arial, sans-serif" font-size="34.0" font-weight="700" fill="#006b5a" text-anchor="middle">Tenant isolation</text>
+<text x="284" y="1137" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#123247" text-anchor="middle">Edge rejects the request</text>
+<path d="M674,987 L796,987" fill="none" stroke="#94611c" stroke-width="4" stroke-dasharray="none" />
+<path d="M796,987 L796,1036" fill="none" stroke="#94611c" stroke-width="5" stroke-dasharray="none" />
+<path d="M784 1020h24l-12 18Z" fill="#94611c" />
+<rect x="556" y="1043" width="480" height="121" fill="#fff1d6" stroke="none" rx="14" stroke-width="2" />
+<text x="796" y="1090" font-family="Arial, sans-serif" font-size="34.0" font-weight="700" fill="#94611c" text-anchor="middle">Cross-tenant routing</text>
+<text x="796" y="1137" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#123247" text-anchor="middle">Delivery is possible</text>
+<text x="540" y="1211" font-family="Arial, sans-serif" font-size="28.7" font-weight="400" fill="#425c70" text-anchor="middle">Cloudflare and CloudFront can reject requests at the edge with HTTP 421.</text>
+<rect x="42" y="1240" width="996" height="154" fill="#112e46" stroke="none" rx="22" stroke-width="2" />
+<rect x="42" y="1279" width="7" height="72" fill="#64e4c7" stroke="none" rx="3" stroke-width="2" />
+<text x="76" y="1303" font-family="Arial, sans-serif" font-size="37.0" font-weight="700" fill="#ffffff" text-anchor="start">A miss means D passed the firewall.</text>
+<text x="76" y="1356" font-family="Arial, sans-serif" font-size="28.4" font-weight="400" fill="#d1e7ef" text-anchor="start">A 421 alone cannot locate the block. Check backend logs to prove delivery.</text>
+</svg>

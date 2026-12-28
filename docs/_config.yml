@@ -20,12 +20,14 @@
 
 title: OneQQ
 email: vandebio1997@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
-  Full stack newbee.
-  Cheap talking, if you have any questions, please raise an issue.
-baseurl: "/" # the subpath of your site, e.g. /blog
+description: Security engineering, cloud architecture, identity and infrastructure practice.
+lang: en
+baseurl: ""
+header_pages:
+  - archive.md
+  - zh.md
+  - about.markdown
 url: "https://wanmail.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: qqone7
 github_username:  wanmail
 
 # Build settings

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect x="0" y="0" width="1080" height="1440" fill="#f4f8f9" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="244" fill="#092738" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="10" fill="#64e4c7" stroke="none" rx="0" stroke-width="2" />
+<text x="48" y="63" font-family="Arial, sans-serif" font-size="28.0" font-weight="700" fill="#64e4c7" text-anchor="start">Layer 7 security   /   Acceptance tests</text>
+<text x="1034" y="63" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="27" font-weight="700" fill="#bde1f4" text-anchor="end">wanmail     06  /  06</text>
+<text x="44" y="148" font-family="Arial, sans-serif" font-size="59.0" font-weight="700" fill="#ffffff" text-anchor="start">Did the egress firewall block it?</text>
+<text x="47" y="209" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#cce2ee" text-anchor="start">Only api.xxx.test is allowed. Check four separate decisions.</text>
+<rect x="44" y="273" width="992" height="219" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="44" y="273" width="162" height="219" fill="#fcebe6" stroke="none" rx="16" stroke-width="2" />
+<g transform="translate(92 319)" fill="none" stroke="#ae352e" stroke-width="4"><circle cx="32" cy="32" r="30" /><ellipse cx="32" cy="32" rx="14" ry="30" /><path d="M2 32H62M7 15H57M7 49H57" /></g>
+<text x="125" y="443" font-family="Arial, sans-serif" font-size="33.0" font-weight="700" fill="#ae352e" text-anchor="middle">DNS</text>
+<text x="232" y="331" font-family="Arial, sans-serif" font-size="34.0" font-weight="700" fill="#112e46" text-anchor="start">Block the malicious name in DNS</text>
+<text x="232" y="393" font-family="Arial, sans-serif" font-size="27.6" font-weight="700" fill="#ae352e" text-anchor="start">Block evil.test. Confirm api.xxx.test still resolves.</text>
+<text x="232" y="446" font-family="Arial, sans-serif" font-size="26.2" font-weight="400" fill="#425c70" text-anchor="start">Check cached answers and existing sessions separately.</text>
+<rect x="44" y="515" width="992" height="219" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="44" y="515" width="162" height="219" fill="#edf3fa" stroke="none" rx="16" stroke-width="2" />
+<g transform="translate(93,558)" fill="none" stroke="#22599a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 3L59 18V48L32 63L5 48V18ZM5 18L32 34L59 18M32 34V63M18 11L46 25" />
+</g>
+<text x="125" y="685" font-family="Arial, sans-serif" font-size="29.3" font-weight="700" fill="#22599a" text-anchor="middle">Network</text>
+<text x="232" y="573" font-family="Arial, sans-serif" font-size="34.0" font-weight="700" fill="#112e46" text-anchor="start">Require the designated gateway</text>
+<text x="232" y="635" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#22599a" text-anchor="start">The Pod must use the gateway.</text>
+<text x="232" y="688" font-family="Arial, sans-serif" font-size="26.8" font-weight="400" fill="#425c70" text-anchor="start">Proxy environment variables alone cannot enforce routing.</text>
+<rect x="44" y="757" width="992" height="219" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="44" y="757" width="162" height="219" fill="#e4f6ef" stroke="none" rx="16" stroke-width="2" />
+<g transform="translate(93,800)" fill="none" stroke="#007767" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M2 9H62V55H2ZM2 24H62M2 40H62M20 9V24M44 9V24M32 24V40M20 40V55M44 40V55" />
+</g>
+<text x="125" y="927" font-family="Arial, sans-serif" font-size="33.0" font-weight="700" fill="#007767" text-anchor="middle">TLS</text>
+<text x="232" y="815" font-family="Arial, sans-serif" font-size="34.0" font-weight="700" fill="#112e46" text-anchor="start">Check SNI and validate the certificate</text>
+<text x="232" y="877" font-family="Arial, sans-serif" font-size="28.6" font-weight="700" fill="#007767" text-anchor="start">Test SAN, trust, dates and server authentication usage.</text>
+<text x="232" y="930" font-family="Arial, sans-serif" font-size="23.9" font-weight="400" fill="#425c70" text-anchor="start">Test missing SNI, ECH, missing certificates and UDP/443.</text>
+<rect x="44" y="999" width="992" height="219" fill="#ffffff" stroke="#cadae4" rx="19" stroke-width="2" />
+<rect x="44" y="999" width="162" height="219" fill="#fff1d6" stroke="none" rx="16" stroke-width="2" />
+<g transform="translate(93,1042)" fill="none" stroke="#94611c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="32" cy="11" r="8" /><path d="M32 19V32H9V46M32 32H55V46" /><rect x="1" y="46" width="16" height="15" rx="2" /><rect x="47" y="46" width="16" height="15" rx="2" />
+</g>
+<text x="125" y="1169" font-family="Arial, sans-serif" font-size="33.0" font-weight="700" fill="#94611c" text-anchor="middle">HTTP</text>
+<text x="232" y="1057" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#112e46" text-anchor="start">Check the hostname on every request</text>
+<text x="232" y="1119" font-family="Arial, sans-serif" font-size="30.0" font-weight="700" fill="#94611c" text-anchor="start">Allow only requests for api.xxx.test.</text>
+<text x="232" y="1172" font-family="Arial, sans-serif" font-size="28.3" font-weight="400" fill="#425c70" text-anchor="start">Check Host in HTTP/1.1 and usually :authority in HTTP/2 or 3.</text>
+<rect x="42" y="1240" width="996" height="154" fill="#112e46" stroke="none" rx="22" stroke-width="2" />
+<rect x="42" y="1279" width="7" height="72" fill="#64e4c7" stroke="none" rx="3" stroke-width="2" />
+<text x="76" y="1303" font-family="Arial, sans-serif" font-size="37.0" font-weight="700" fill="#ffffff" text-anchor="start">Find the enforcing device and rule in the logs.</text>
+<text x="76" y="1356" font-family="Arial, sans-serif" font-size="27.5" font-weight="400" fill="#d1e7ef" text-anchor="start">Neither a client error nor a 421 from an external site proves a block at egress.</text>
+</svg>

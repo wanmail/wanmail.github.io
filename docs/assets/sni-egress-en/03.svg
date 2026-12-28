@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+<rect x="0" y="0" width="1080" height="1440" fill="#f4f8f9" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="244" fill="#092738" stroke="none" rx="0" stroke-width="2" />
+<rect x="0" y="0" width="1080" height="10" fill="#64e4c7" stroke="none" rx="0" stroke-width="2" />
+<text x="48" y="63" font-family="Arial, sans-serif" font-size="28.0" font-weight="700" fill="#64e4c7" text-anchor="start">Layer 7 security   /   Server identity</text>
+<text x="1034" y="63" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="27" font-weight="700" fill="#bde1f4" text-anchor="end">wanmail     03  /  06</text>
+<text x="44" y="148" font-family="Arial, sans-serif" font-size="59.0" font-weight="700" fill="#ffffff" text-anchor="start">Why trust a certificate over SNI?</text>
+<text x="47" y="209" font-family="Arial, sans-serif" font-size="29.4" font-weight="400" fill="#cce2ee" text-anchor="start">The client supplies SNI. A public CA checks domain control before issuance.</text>
+<text x="45" y="310" font-family="Arial, sans-serif" font-size="31.8" font-weight="700" fill="#123247" text-anchor="start">One curl command, three certificates</text>
+<text x="1032" y="310" font-family="Arial, sans-serif" font-size="26.0" font-weight="400" fill="#425c70" text-anchor="end">Test endpoint</text>
+<rect x="44" y="341" width="992" height="184" fill="#112e46" stroke="none" rx="18" stroke-width="2" />
+<text x="76" y="398" font-family="Menlo, monospace" font-size="35" font-weight="700" fill="#ffffff" text-anchor="start">curl -v --http1.1 \</text>
+<text x="119" y="448" font-family="Menlo, monospace" font-size="35" font-weight="700" fill="#bde1f4" text-anchor="start">--resolve api.xxx.test:443:203.0.113.10 \</text>
+<text x="119" y="498" font-family="Menlo, monospace" font-size="35" font-weight="700" fill="#64e4c7" text-anchor="start">https://api.xxx.test</text>
+<text x="46" y="582" font-family="Arial, sans-serif" font-size="33.0" font-weight="700" fill="#123247" text-anchor="start">Same IP and SNI. Only the server certificate changes.</text>
+<rect x="44" y="615" width="258" height="74" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="173.0" y="662.86" font-family="Arial, sans-serif" font-size="29.0" font-weight="700" fill="#ffffff" text-anchor="middle">Evidence</text>
+<rect x="304" y="615" width="242" height="74" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="425.0" y="662.86" font-family="Arial, sans-serif" font-size="29.0" font-weight="700" fill="#ffffff" text-anchor="middle">C   Valid</text>
+<rect x="548" y="615" width="236" height="74" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="666.0" y="662.86" font-family="Arial, sans-serif" font-size="29.0" font-weight="700" fill="#ffffff" text-anchor="middle">C′   Wrong name</text>
+<rect x="786" y="615" width="250" height="74" fill="#112e46" stroke="none" rx="6" stroke-width="2" />
+<text x="911.0" y="662.86" font-family="Arial, sans-serif" font-size="29.0" font-weight="700" fill="#ffffff" text-anchor="middle">C″   Self-signed</text>
+<rect x="44" y="691" width="258" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="173.0" y="739.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">Certificate SAN</text>
+<rect x="304" y="691" width="242" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="425.0" y="739.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="400" fill="#112e46" text-anchor="middle">api.xxx.test</text>
+<rect x="548" y="691" width="236" height="74" fill="#fcebe6" stroke="none" rx="6" stroke-width="2" />
+<text x="666.0" y="739.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#ae352e" text-anchor="middle">evil.test only</text>
+<rect x="786" y="691" width="250" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="911.0" y="739.54" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="31" font-weight="400" fill="#112e46" text-anchor="middle">api.xxx.test</text>
+<rect x="44" y="767" width="258" height="74" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="173.0" y="815.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">Trusted chain?</text>
+<rect x="304" y="767" width="242" height="74" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="425.0" y="815.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="middle">Yes</text>
+<rect x="548" y="767" width="236" height="74" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="666.0" y="815.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="middle">Yes</text>
+<rect x="786" y="767" width="250" height="74" fill="#fcebe6" stroke="none" rx="6" stroke-width="2" />
+<text x="911.0" y="815.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#ae352e" text-anchor="middle">No</text>
+<rect x="44" y="843" width="258" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="173.0" y="891.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#112e46" text-anchor="middle">curl defaults</text>
+<rect x="304" y="843" width="242" height="74" fill="#edf3fa" stroke="none" rx="6" stroke-width="2" />
+<text x="425.0" y="891.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="middle">Pass</text>
+<rect x="548" y="843" width="236" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="666.0" y="891.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="middle">Error 60</text>
+<rect x="786" y="843" width="250" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="911.0" y="891.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#112e46" text-anchor="middle">Error 60</text>
+<rect x="44" y="919" width="258" height="74" fill="#eaf0f5" stroke="none" rx="6" stroke-width="2" />
+<text x="173.0" y="967.54" font-family="Arial, sans-serif" font-size="28.4" font-weight="700" fill="#112e46" text-anchor="middle">Egress · SNI only</text>
+<rect x="304" y="919" width="242" height="74" fill="#edf3fa" stroke="none" rx="6" stroke-width="2" />
+<text x="425.0" y="967.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="middle">Allow</text>
+<rect x="548" y="919" width="236" height="74" fill="#fcebe6" stroke="none" rx="6" stroke-width="2" />
+<text x="666.0" y="967.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#ae352e" text-anchor="middle">Miss</text>
+<rect x="786" y="919" width="250" height="74" fill="#fcebe6" stroke="none" rx="6" stroke-width="2" />
+<text x="911.0" y="967.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#ae352e" text-anchor="middle">Miss</text>
+<rect x="44" y="995" width="258" height="74" fill="#ffffff" stroke="none" rx="6" stroke-width="2" />
+<text x="173.0" y="1043.54" font-family="Arial, sans-serif" font-size="28.1" font-weight="700" fill="#112e46" text-anchor="middle">SNI + cert checks</text>
+<rect x="304" y="995" width="242" height="74" fill="#edf3fa" stroke="none" rx="6" stroke-width="2" />
+<text x="425.0" y="1043.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#22599a" text-anchor="middle">Allow</text>
+<rect x="548" y="995" width="236" height="74" fill="#e4f6ef" stroke="none" rx="6" stroke-width="2" />
+<text x="666.0" y="1043.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#006b5a" text-anchor="middle">Block · Name</text>
+<rect x="786" y="995" width="250" height="74" fill="#e4f6ef" stroke="none" rx="6" stroke-width="2" />
+<text x="911.0" y="1043.54" font-family="Arial, sans-serif" font-size="31.0" font-weight="700" fill="#006b5a" text-anchor="middle">Block · Trust</text>
+<text x="48" y="1120" font-family="Arial, sans-serif" font-size="31.0" font-weight="400" fill="#425c70" text-anchor="start">Error 60 comes from curl. A compromised client may skip verification.</text>
+<text x="48" y="1170" font-family="Arial, sans-serif" font-size="30.0" font-weight="400" fill="#425c70" text-anchor="start">The firewall can also check dates and server authentication usage.</text>
+<rect x="42" y="1240" width="996" height="154" fill="#112e46" stroke="none" rx="22" stroke-width="2" />
+<rect x="42" y="1279" width="7" height="72" fill="#64e4c7" stroke="none" rx="3" stroke-width="2" />
+<text x="76" y="1303" font-family="Arial, sans-serif" font-size="37.0" font-weight="700" fill="#ffffff" text-anchor="start">A certificate is public. Signing requires the key.</text>
+<text x="76" y="1356" font-family="Arial, sans-serif" font-size="27.1" font-weight="400" fill="#d1e7ef" text-anchor="start">In a full TLS 1.3 certificate handshake, the client verifies the server's signature.</text>
+</svg>

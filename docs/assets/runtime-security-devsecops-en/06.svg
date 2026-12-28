@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 900 1200" role="img">
+<rect x="0" y="0" width="900" height="1200" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="900" height="11" rx="0" fill="#112f47" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="675.0" height="11" rx="0" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="36" y="60" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="700">DevSecOps   /   Runtime security</text>
+<text x="735" y="60" text-anchor="end" fill="#465f74" font-family="Arial, sans-serif" font-size="22.0" font-weight="600">IaC and policy as code</text>
+<text x="864" y="60" text-anchor="end" fill="#112f47" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">06 / 08</text>
+<text x="34" y="129" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="43.0" font-weight="700">One service, two configurations</text>
+<text x="36" y="177" text-anchor="start" fill="#465f74" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Read orders and send notifications. Export storage permissions are omitted.</text>
+<rect x="36" y="201" width="55" height="41" rx="7" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="63.5" y="229.42" text-anchor="middle" fill="#ffffff" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="22" font-weight="700">01</text>
+<text x="106" y="233" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="28.0" font-weight="700">kubernetes.yaml   /   Connectivity and workload identity</text>
+<text x="37" y="278" text-anchor="start" fill="#00745F" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">NetworkPolicy</text>
+<text x="245" y="278" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="22.2" font-weight="400">Labels select database Pods in the same namespace.</text>
+<rect x="36" y="294" width="828" height="168" rx="9" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text xml:space="preserve" x="55" y="322" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">podSelector: {matchLabels: {app: report}}</text>
+<text xml:space="preserve" x="55" y="346" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">policyTypes: [Egress]</text>
+<text xml:space="preserve" x="55" y="370" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">egress:</text>
+<text xml:space="preserve" x="55" y="394" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">  - to:</text>
+<text xml:space="preserve" x="55" y="418" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">      - podSelector: {matchLabels: {app: orders-db}}</text>
+<text xml:space="preserve" x="55" y="442" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">    ports: [{protocol: TCP, port: 5432}]</text>
+<text x="37" y="500" text-anchor="start" fill="#00745F" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">IRSA</text>
+<text x="144" y="500" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="22.8" font-weight="400">The finance/report ServiceAccount references an IAM role via IRSA.</text>
+<rect x="36" y="514" width="828" height="96" rx="9" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text xml:space="preserve" x="55" y="542" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">annotations:</text>
+<text xml:space="preserve" x="55" y="566" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">  eks.amazonaws.com/role-arn:</text>
+<text xml:space="preserve" x="55" y="590" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">    arn:aws:iam::123456789012:role/report-notifier</text>
+<rect x="36" y="633" width="55" height="41" rx="7" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="63.5" y="661.42" text-anchor="middle" fill="#ffffff" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="22" font-weight="700">02</text>
+<text x="106" y="665" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="27.6" font-weight="700">main.tf   /   Terraform for Vault credentials and IAM grants</text>
+<text x="37" y="712" text-anchor="start" fill="#00745F" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">Vault</text>
+<text x="144" y="712" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">The login inherits read access from report_ro.</text>
+<rect x="36" y="726" width="828" height="120" rx="9" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text xml:space="preserve" x="55" y="754" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">CREATE ROLE "{{name}}" WITH LOGIN INHERIT</text>
+<text xml:space="preserve" x="55" y="778" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">  PASSWORD '{{password}}'</text>
+<text xml:space="preserve" x="55" y="802" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">  VALID UNTIL '{{expiration}}'</text>
+<text xml:space="preserve" x="55" y="826" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">  IN ROLE report_ro;</text>
+<text x="37" y="887" text-anchor="start" fill="#00745F" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">IAM</text>
+<text x="144" y="887" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="22.1" font-weight="400">This policy grants SendMessage on the report-ready queue.</text>
+<rect x="36" y="904" width="828" height="96" rx="9" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text xml:space="preserve" x="55" y="932" fill="#edf6ff" font-family="Menlo, monospace" font-size="21" font-weight="500">Effect   = "Allow"</text>
+<text xml:space="preserve" x="55" y="956" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">Action   = "sqs:SendMessage"</text>
+<text xml:space="preserve" x="55" y="980" fill="#7cedd1" font-family="Menlo, monospace" font-size="21" font-weight="500">Resource = data.aws_sqs_queue.ready.arn</text>
+<text x="37" y="1032" text-anchor="start" fill="#465f74" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Add egress for DNS, Vault, STS and SQS where required.</text>
+<rect x="34" y="1049" width="832" height="122" rx="10" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text x="59" y="1098" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="29.0" font-weight="700">Check the IAM trust policy and effective grants.</text>
+<text x="59" y="1142" text-anchor="start" fill="#cee6ef" font-family="Arial, sans-serif" font-size="22.6" font-weight="400">Allow order reads and notifications. Deny order updates and queue reads.</text>
+</svg>

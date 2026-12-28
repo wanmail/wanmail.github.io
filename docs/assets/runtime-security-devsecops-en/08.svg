@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 900 1200" role="img">
+<rect x="0" y="0" width="900" height="1200" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="900" height="11" rx="0" fill="#112f47" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="900.0" height="11" rx="0" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="36" y="60" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="700">DevSecOps   /   Runtime security</text>
+<text x="735" y="60" text-anchor="end" fill="#465f74" font-family="Arial, sans-serif" font-size="22.0" font-weight="600">Verification</text>
+<text x="864" y="60" text-anchor="end" fill="#112f47" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">08 / 08</text>
+<text x="34" y="129" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="43.0" font-weight="700">Is the service ready for production?</text>
+<text x="36" y="177" text-anchor="start" fill="#465f74" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Use the reporting identity and test data in an isolated environment.</text>
+<rect x="36" y="211" width="828" height="116" rx="9" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<circle cx="111" cy="246" r="21" fill="#00745F" />
+<text x="111" y="254" text-anchor="middle" fill="#ffffff" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="23" font-weight="700">01</text>
+<text x="111" y="306" text-anchor="middle" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Allow</text>
+<path d="M185 229v80" stroke="#acbfcc" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="205" y="254" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">Read orders and send a notification</text>
+<text x="205" y="298" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="18.5" font-weight="400">Only permitted orders appear. The right queue gets the message.</text>
+<rect x="36" y="342" width="828" height="116" rx="9" fill="#e9f2fb" stroke="none" stroke-width="1.7" />
+<circle cx="111" cy="377" r="21" fill="#205887" />
+<text x="111" y="385" text-anchor="middle" fill="#ffffff" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="23" font-weight="700">02</text>
+<text x="111" y="437" text-anchor="middle" fill="#205887" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Deny</text>
+<path d="M185 360v80" stroke="#acbfcc" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="205" y="385" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">Try updating orders or reading messages</text>
+<text x="205" y="429" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="20.2" font-weight="400">Check explicit database and SQS denials. A timeout proves little.</text>
+<rect x="36" y="473" width="828" height="116" rx="9" fill="#fff1e3" stroke="none" stroke-width="1.7" />
+<circle cx="111" cy="508" r="21" fill="#914410" />
+<text x="111" y="516" text-anchor="middle" fill="#ffffff" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="23" font-weight="700">03</text>
+<text x="111" y="568" text-anchor="middle" fill="#914410" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Alert</text>
+<path d="M185 491v80" stroke="#acbfcc" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="205" y="516" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">Exceed the per-export threshold</text>
+<text x="205" y="560" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="22.0" font-weight="400">Find user, version, volume and outcome in the alert.</text>
+<rect x="36" y="604" width="828" height="116" rx="9" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<circle cx="111" cy="639" r="21" fill="#00745F" />
+<text x="111" y="647" text-anchor="middle" fill="#ffffff" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="23" font-weight="700">04</text>
+<text x="111" y="699" text-anchor="middle" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Harden</text>
+<path d="M185 622v80" stroke="#acbfcc" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="205" y="647" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="18.8" font-weight="700">Compare the running process with its manifest</text>
+<text x="205" y="691" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="21.5" font-weight="400">Check its identity and effective operating system privileges.</text>
+<rect x="36" y="737" width="828" height="95" rx="8" fill="#fcebed" stroke="none" stroke-width="1.7" />
+<text x="54" y="775" text-anchor="start" fill="#b22d3a" font-family="Arial, sans-serif" font-size="22.0" font-weight="700">Network test   /   Verify the route. Check the plugin's deny logs.</text>
+<text x="54" y="809" text-anchor="start" fill="#b22d3a" font-family="Arial, sans-serif" font-size="17.9" font-weight="600">Check alerts and blocks separately. An alert alone cannot prove a request failed.</text>
+<text x="36" y="873" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.6" font-weight="700">Feed production findings into the next test</text>
+<rect x="36.0" y="888" width="261.6666666666667" height="117" rx="9" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<text x="166.83333333333334" y="940" text-anchor="middle" fill="#00745F" font-family="Arial, sans-serif" font-size="26.0" font-weight="600">Release</text>
+<text x="166.83333333333334" y="974" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="21.5" font-weight="400">Check identity and policy</text>
+<path d="M300.6666666666667 946H306.6666666666667" stroke="#00745F" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M316.6666666666667 946l-14 -7v14Z" fill="#00745F" />
+<rect x="318.6666666666667" y="888" width="261.6666666666667" height="117" rx="9" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<text x="449.5" y="940" text-anchor="middle" fill="#00745F" font-family="Arial, sans-serif" font-size="26.0" font-weight="600">Runtime</text>
+<text x="449.5" y="974" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="22.0" font-weight="400">Review alert quality</text>
+<path d="M583.3333333333334 946H589.3333333333334" stroke="#00745F" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M599.3333333333334 946l-14 -7v14Z" fill="#00745F" />
+<rect x="601.3333333333334" y="888" width="261.6666666666667" height="117" rx="9" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<text x="732.1666666666667" y="940" text-anchor="middle" fill="#00745F" font-family="Arial, sans-serif" font-size="26.0" font-weight="600">Next change</text>
+<text x="732.1666666666667" y="974" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="22.0" font-weight="400">Add regression tests</text>
+<rect x="34" y="1049" width="832" height="122" rx="10" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text x="59" y="1098" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="29.0" font-weight="700">DevSec finds risks. SecOps ships safeguards.</text>
+<text x="59" y="1142" text-anchor="start" fill="#cee6ef" font-family="Arial, sans-serif" font-size="19.8" font-weight="400">Retest affected services when shared roles or policies change, even if code is unchanged.</text>
+</svg>

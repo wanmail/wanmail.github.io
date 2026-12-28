@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 900 1200" role="img">
+<rect x="0" y="0" width="900" height="1200" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="900" height="11" rx="0" fill="#112f47" stroke="none" stroke-width="1.7" />
+<rect x="0" y="0" width="112.5" height="11" rx="0" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="36" y="60" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="23.0" font-weight="700">DevSecOps   /   Runtime security</text>
+<text x="735" y="60" text-anchor="end" fill="#465f74" font-family="Arial, sans-serif" font-size="22.0" font-weight="600">Lifecycle</text>
+<text x="864" y="60" text-anchor="end" fill="#112f47" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="24" font-weight="700">01 / 08</text>
+<text x="34" y="129" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="43.0" font-weight="700">What gets lost between Dev and Ops?</text>
+<text x="36" y="177" text-anchor="start" fill="#465f74" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Code review catches defects early. When do runtime controls get defined?</text>
+<rect x="36" y="211" width="828" height="73" rx="10" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="55" y="257" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="25.6" font-weight="700">The service can now export orders but no longer updates them.</text>
+<rect x="36" y="299" width="396" height="151" rx="10" fill="#e9f2fb" stroke="none" stroke-width="1.7" />
+<text x="58" y="339" text-anchor="start" fill="#205887" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">DevSec   /   Code review</text>
+<text x="58" y="386" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Update code removed?</text>
+<text x="58" y="426" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Export authorization checked?</text>
+<rect x="468" y="299" width="396" height="151" rx="10" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<text x="490" y="339" text-anchor="start" fill="#00745F" font-family="Arial, sans-serif" font-size="24.0" font-weight="700">SecOps   /   Runtime checks</text>
+<text x="490" y="386" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="24.0" font-weight="400">Can the database user still write?</text>
+<text x="490" y="426" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="23.7" font-weight="400">Will 100,000 rows trigger an alert?</text>
+<path d="M436 373H454" stroke="#00745F" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M464 373l-14 -7v14Z" fill="#00745F" />
+<rect x="36" y="468" width="828" height="67" rx="9" fill="#fff1e3" stroke="none" stroke-width="1.7" />
+<text x="53" y="511" text-anchor="start" fill="#914410" font-family="Arial, sans-serif" font-size="23.0" font-weight="700">Code checks alone leave a gap in SecOps.</text>
+<g transform="translate(0,343)">
+<text x="36" y="242" text-anchor="start" fill="#112f47" font-family="Arial, sans-serif" font-size="27.0" font-weight="700">CNCF   /   Security across four stages</text>
+<text x="864" y="242" text-anchor="end" fill="#465f74" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Cloud Native Security Whitepaper v2</text>
+<rect x="36" y="258" width="191" height="104" rx="9" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="131" y="291" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="25.0" font-weight="600">Develop</text>
+<text x="131" y="319" text-anchor="middle" fill="#465f74" font-family="Arial, sans-serif" font-size="20.0" font-weight="400">Source code</text>
+<text x="131" y="350" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Static analysis</text>
+<path d="M230 308H236" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M246 308l-14 -7v14Z" fill="#465f74" />
+<rect x="248" y="258" width="191" height="104" rx="9" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="343" y="291" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="25" font-weight="600">Distribute</text>
+<text x="343" y="319" text-anchor="middle" fill="#465f74" font-family="Arial, sans-serif" font-size="20.0" font-weight="400">Images</text>
+<text x="343" y="350" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Image scan</text>
+<path d="M442 308H448" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M458 308l-14 -7v14Z" fill="#465f74" />
+<rect x="460" y="258" width="191" height="104" rx="9" fill="#f3f7fa" stroke="none" stroke-width="1.7" />
+<text x="555" y="291" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="25.0" font-weight="600">Deploy</text>
+<text x="555" y="319" text-anchor="middle" fill="#465f74" font-family="Arial, sans-serif" font-size="20.0" font-weight="400">Manifests</text>
+<text x="555" y="350" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Policy checks</text>
+<path d="M654 308H660" stroke="#465f74" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M670 308l-14 -7v14Z" fill="#465f74" />
+<rect x="672" y="258" width="191" height="104" rx="9" fill="#00745F" stroke="none" stroke-width="1.7" />
+<text x="767" y="291" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="24.6" font-weight="600">Runtime</text>
+<text x="767" y="319" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20.0" font-weight="400">Live workload</text>
+<text x="767" y="350" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20.5" font-weight="400">Monitor activity</text>
+<path d="M767 364V375" stroke="#00745F" stroke-width="2.5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M767 383l-7 -12h14Z" fill="#00745F" />
+<rect x="36" y="385" width="586" height="71" rx="7" fill="#205887" stroke="none" stroke-width="1.7" />
+<text x="110" y="429" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="600">Application</text>
+<path d="M184 398v45" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="204" y="414" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="600">Process and service access</text>
+<text x="204" y="442" text-anchor="start" fill="#e3f0f8" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Access logs</text>
+<path d="M661 421H636" stroke="#00745F" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M626 421l14 -7v14Z" fill="#00745F" />
+<rect x="36" y="464" width="586" height="71" rx="7" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text x="110" y="508" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20.3" font-weight="600">Orchestration</text>
+<path d="M184 477v45" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="204" y="493" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="600">Network and container policy</text>
+<text x="204" y="521" text-anchor="start" fill="#e3f0f8" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Audit logs</text>
+<path d="M661 500H636" stroke="#00745F" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M626 500l14 -7v14Z" fill="#00745F" />
+<rect x="36" y="543" width="586" height="71" rx="7" fill="#475d6b" stroke="none" stroke-width="1.7" />
+<text x="110" y="587" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="24.0" font-weight="600">Cloud</text>
+<path d="M184 556v45" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="204" y="572" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="23.0" font-weight="600">Identity and encryption</text>
+<text x="204" y="600" text-anchor="start" fill="#e3f0f8" font-family="Arial, sans-serif" font-size="21.0" font-weight="400">Audit and flow logs</text>
+<path d="M661 579H636" stroke="#00745F" stroke-width="3.3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M626 579l14 -7v14Z" fill="#00745F" />
+<rect x="666" y="385" width="198" height="229" rx="9" fill="#e8f6f0" stroke="none" stroke-width="1.7" />
+<text x="765" y="423" text-anchor="middle" fill="#00745F" font-family="Arial, sans-serif" font-size="24.0" font-weight="600">Foundations</text>
+<text x="765" y="466" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Access control</text>
+<text x="765" y="505" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Credentials</text>
+<text x="765" y="544" text-anchor="middle" fill="#112f47" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Policies</text>
+<text x="765" y="583" text-anchor="middle" fill="#112f47" font-family="Arial, Hiragino Sans GB, sans-serif" font-size="23" font-weight="400">…</text>
+<text x="36" y="648" text-anchor="start" fill="#465f74" font-family="Arial, sans-serif" font-size="20.1" font-weight="400">Adapted from the CNCF lifecycle and Figure 5 on page 19 of the whitepaper.</text>
+</g>
+<rect x="34" y="1049" width="832" height="122" rx="10" fill="#112f47" stroke="none" stroke-width="1.7" />
+<text x="59" y="1098" text-anchor="start" fill="#ffffff" font-family="Arial, sans-serif" font-size="29.0" font-weight="700">Design runtime policy during development.</text>
+<text x="59" y="1142" text-anchor="start" fill="#cee6ef" font-family="Arial, sans-serif" font-size="23.0" font-weight="400">Define access, hardening and alerts early. Test them again at deployment.</text>
+</svg>
