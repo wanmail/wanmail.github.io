@@ -23,6 +23,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### In the Age of AI, Who Protects the Most Vulnerable Online?
+
+2026-12-27 · The same hijacked routers attack two stores a night apart. Who can use the hours in between to stop the traffic at its source and trace it back to the people in control?
+
+[English](/posts/ai-network-security-en/) · [中文原文](/posts/ai-network-security/)
+
+---
+
 ### Network Access Control from the Data Center to Kubernetes
 
 2026-12-27 · How can an unchanged firewall rule suddenly let one service reach another? Follow a payments company from dedicated servers to a hybrid cloud and Kubernetes, and see where to enforce policy as workloads move and more services share a single IP address.

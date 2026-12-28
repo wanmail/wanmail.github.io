@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I'm OneQQ. I write about security engineering, cloud infrastructure, identity and access management, and the practical trade-offs behind technical architecture.
+I'm OneQQ. This blog explores software engineering, systems architecture, infrastructure, operations and security, with an emphasis on practical technical decisions and trade-offs for engineers and technology leaders.
 
 Articles explore how systems work, where security controls take effect, and what changes as infrastructure evolves.
 

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Security Engineering Notes
+title: Engineering & Architecture Notes
 ---
 
-Practical perspectives on cloud security, network architecture, identity, and infrastructure engineering.
+Practical perspectives on software engineering, architecture, infrastructure, operations, security, and technology leadership.
 
 [Browse all articles](/archive/) · [中文文章](/zh/)
 
