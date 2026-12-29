@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1280" viewBox="0 0 840 1280" role="img"><title>Who gets the keys for a refund lookup?</title><g font-family="Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1280" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Credential security   /   Agent credentials</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">11   /   12</text>
+<text x="30" y="106" font-size="34" font-weight="700" fill="#102F47" text-anchor="start">Who gets the keys for a refund lookup?</text>
+<path d="M35 153 L85 153" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 153 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="160" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Key or signature</text>
+<path d="M316 153 L366 153" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 153 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="160" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Order data</text>
+<path d="M603 153H655" stroke="#415D70" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="672" y="160" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Isolation boundary</text>
+<path d="M30 191H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="239" font-size="25" font-weight="700" fill="#AA4126" text-anchor="start">Direct</text>
+<text x="174" y="239" font-size="20" font-weight="700" fill="#102F47" text-anchor="start">Third-party code runs in a sandbox with credentials</text>
+<rect x="335.0" y="273" width="170" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(420 303)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="420" y="351" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">AWS STS</text>
+<rect x="30" y="414" width="508" height="218" rx="15" fill="#FFFAF6"/>
+<rect x="30" y="414" width="508" height="218" rx="15" stroke="#AA4126" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+<text x="46" y="447" font-size="18" font-weight="700" fill="#AA4126" text-anchor="start">Agent sandbox</text>
+<path d="M420 374 L420 449" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 449 l-7 -9 m7 9 l7 -9" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="437" y="400" font-size="18" font-weight="700" fill="#BA421D" text-anchor="start">Temporary keys</text>
+<rect x="53.0" y="455" width="162" height="96" rx="13" fill="#EAF2FB"/>
+<g transform="translate(134 485)" fill="none" stroke="#225985" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="134" y="533" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Agent</text>
+<rect x="329.0" y="455" width="182" height="96" rx="13" fill="#FFF0E8"/>
+<g transform="translate(420 485)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="420" y="533" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">Tool process</text>
+<rect x="615.0" y="455" width="182" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(706 485)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="706" y="533" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">S3</text>
+<path d="M221 490 L323 490" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323 490 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272.0" y="474" font-size="17" font-weight="700" fill="#225985" text-anchor="middle">Ask</text>
+<path d="M516 490 L609 490" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M609 490 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="576" y="474" font-size="17" font-weight="700" fill="#BA421D" text-anchor="middle">Sign</text>
+<path d="M609 529 L516 529" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M516 529 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="575" y="557" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Reply</text>
+<path d="M323 529 L221 529" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221 529 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272" y="557" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">State</text>
+<text x="134" y="600" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Request refund status</text>
+<text x="420" y="600" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Can read keys</text>
+<text x="706" y="600" font-size="18" font-weight="700" fill="#102F47" text-anchor="middle">Verify signature</text>
+<path d="M30 665H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="711" font-size="25" font-weight="700" fill="#006C61" text-anchor="start">Proxy</text>
+<text x="174" y="711" font-size="20" font-weight="700" fill="#102F47" text-anchor="start">Keys stay outside. Only the refund status returns.</text>
+<rect x="335.0" y="743" width="170" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(420 773)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="420" y="821" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">AWS STS</text>
+<rect x="30" y="884" width="210" height="218" rx="15" fill="#F5F9FE"/>
+<rect x="30" y="884" width="210" height="218" rx="15" stroke="#225985" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+<text x="46" y="917" font-size="18" font-weight="700" fill="#225985" text-anchor="start">Agent sandbox</text>
+<rect x="300" y="884" width="240" height="218" rx="15" fill="#F5FBF9"/>
+<rect x="300" y="884" width="240" height="218" rx="15" stroke="#006C61" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+<text x="316" y="917" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Outside</text>
+<path d="M420 844 L420 919" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 919 l-7 -9 m7 9 l7 -9" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="437" y="870" font-size="18" font-weight="700" fill="#BA421D" text-anchor="start">Temporary keys</text>
+<rect x="53.0" y="925" width="162" height="96" rx="13" fill="#EAF2FB"/>
+<g transform="translate(134 955)" fill="none" stroke="#225985" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="134" y="1003" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Agent</text>
+<rect x="329.0" y="925" width="182" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(420 955)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 -18L16 -12V0Q16 10 0 18Q-16 10 -16 0V-12Z M-7 0L-2 5L8 -5"/></g>
+<text x="420" y="1003" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Order proxy</text>
+<rect x="615.0" y="925" width="182" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(706 955)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="706" y="1003" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">S3</text>
+<path d="M221 960 L323 960" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323 960 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272.0" y="944" font-size="17" font-weight="700" fill="#225985" text-anchor="middle">Ask</text>
+<path d="M516 960 L609 960" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M609 960 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="576" y="944" font-size="17" font-weight="700" fill="#BA421D" text-anchor="middle">Sign</text>
+<path d="M609 999 L516 999" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M516 999 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="575" y="1027" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Reply</text>
+<path d="M323 999 L221 999" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221 999 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272" y="1027" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">State</text>
+<text x="134" y="1070" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Order ID only</text>
+<text x="420" y="1070" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">Check ownership</text>
+<text x="706" y="1070" font-size="18" font-weight="700" fill="#102F47" text-anchor="middle">Verify signature</text>
+<rect x="30" y="1140" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1183" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">One refund lookup needs no archive-wide access</text>
+<text x="54" y="1221" font-size="18" font-weight="400" fill="#CCDFEB" text-anchor="start">Use distinct identities. Only the proxy can assume the archive role and connect to S3.</text>
+</g></svg>

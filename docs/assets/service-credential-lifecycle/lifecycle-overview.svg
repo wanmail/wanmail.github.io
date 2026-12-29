@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img">
+<title>一对长期密钥从创建到销毁</title>
+<desc>管理员下载的 CSV、聊天记录、流水线变量和备份都可能保留长期凭据。退役时，分别检查密钥状态、存量副本和已经签发的会话。</desc>
+<g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1120" fill="white" rx="0"/>
+<text x="32" y="43" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">服务凭据安全   /   数据生命周期</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">02   /   12</text>
+<text x="30" y="106" font-size="36" font-weight="700" fill="#102F47" text-anchor="start">一对长期密钥从创建到销毁</text>
+<text x="30" y="151" font-size="21" font-weight="400" fill="#415D70" text-anchor="start">同一对 AK/SK 只签发一次，却可能在多处留下副本。</text>
+<path d="M30 178 H810" fill="none" stroke="#D5E1EA" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="86" y="219" font-size="19" font-weight="700" fill="#415D70" text-anchor="middle">阶段</text>
+<text x="332" y="219" font-size="21" font-weight="700" fill="#102F47" text-anchor="middle">密钥经过的系统和人员</text>
+<text x="676" y="219" font-size="21" font-weight="700" fill="#AA4126" text-anchor="middle">可能留下的副本</text>
+<path d="M332 328v34m-6 -8l6 8l6 -8" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="260" width="111" height="50" fill="#EAF2FB" rx="25"/>
+<text x="85" y="293" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">创建</text>
+<rect x="159" y="243" width="346" height="84" fill="#F1F6FA" rx="12"/>
+<g transform="translate(189 285)">
+<path d="M-12 0a7 7 0 1 1 14 0a7 7 0 1 1 -14 0 M2 0H17v7m-7 -7v5" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="223" y="279" font-size="21" font-weight="700" fill="#102F47" text-anchor="start">AWS IAM → 管理员</text>
+<text x="223" y="308" font-size="18" font-weight="400" fill="#415D70" text-anchor="start">创建时返回 AK/SK</text>
+<path d="M507 285h40" fill="none" stroke="#AA4126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="550" y="254" width="260" height="62" fill="#FFF0E9" rx="12"/>
+<path d="M571 273h13l7 7v17h-20zM584 273v7h7m-15 5h10m-10 6h8" fill="none" stroke="#AA4126" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="292" font-size="20" font-weight="700" fill="#AA4126" text-anchor="start">下载的 CSV</text>
+<path d="M332 452v34m-6 -8l6 8l6 -8" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="384" width="111" height="50" fill="#EAF2FB" rx="25"/>
+<text x="85" y="417" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">传输</text>
+<rect x="159" y="367" width="346" height="84" fill="#F1F6FA" rx="12"/>
+<g transform="translate(189 409)">
+<path d="M-16 -11H15V8H-2l-9 8v-8h-5Z M-8 -4h15m-15 6h9" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="223" y="403" font-size="21" font-weight="700" fill="#102F47" text-anchor="start">开发 → 上线同事</text>
+<text x="223" y="432" font-size="18" font-weight="400" fill="#415D70" text-anchor="start">通过聊天工具转交密钥</text>
+<path d="M507 409h40" fill="none" stroke="#AA4126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="550" y="378" width="260" height="62" fill="#FFF0E9" rx="12"/>
+<path d="M571 397h13l7 7v17h-20zM584 397v7h7m-15 5h10m-10 6h8" fill="none" stroke="#AA4126" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="416" font-size="20" font-weight="700" fill="#AA4126" text-anchor="start">聊天记录、.env</text>
+<path d="M332 576v34m-6 -8l6 8l6 -8" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="508" width="111" height="50" fill="#EAF2FB" rx="25"/>
+<text x="85" y="541" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">存储</text>
+<rect x="159" y="491" width="346" height="84" fill="#F1F6FA" rx="12"/>
+<g transform="translate(189 533)">
+<path d="M-15 -12H15V-2H-15Z M-15 3H15V13H-15Z M-9 -7h3m-3 15h3" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="223" y="527" font-size="21" font-weight="700" fill="#102F47" text-anchor="start">部署流水线</text>
+<text x="223" y="556" font-size="18" font-weight="400" fill="#415D70" text-anchor="start">写入 Kubernetes Secret</text>
+<path d="M507 533h40" fill="none" stroke="#AA4126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="550" y="502" width="260" height="62" fill="#FFF0E9" rx="12"/>
+<path d="M571 521h13l7 7v17h-20zM584 521v7h7m-15 5h10m-10 6h8" fill="none" stroke="#AA4126" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="540" font-size="20" font-weight="700" fill="#AA4126" text-anchor="start">流水线变量、备份</text>
+<rect x="30" y="632" width="111" height="50" fill="#EAF2FB" rx="25"/>
+<text x="85" y="665" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">使用</text>
+<rect x="159" y="615" width="346" height="84" fill="#F1F6FA" rx="12"/>
+<g transform="translate(189 657)">
+<path d="M-11 -11H11V11H-11Z M-5 -16v5m10 -5v5m-10 22v5m10 -5v5M-16 -5h5m-5 10h5m22 -10h5m-5 10h5 M-4 -4H4V4H-4Z" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="223" y="651" font-size="21" font-weight="700" fill="#102F47" text-anchor="start">订单服务签名访问 S3</text>
+<text x="223" y="680" font-size="18" font-weight="400" fill="#415D70" text-anchor="start">本地签名，SK 不随请求发送</text>
+<path d="M507 657h40" fill="none" stroke="#AA4126" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="550" y="626" width="260" height="62" fill="#FFF0E9" rx="12"/>
+<path d="M571 645h13l7 7v17h-20zM584 645v7h7m-15 5h10m-10 6h8" fill="none" stroke="#AA4126" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="664" font-size="20" font-weight="700" fill="#AA4126" text-anchor="start">进程内存、转储</text>
+<path d="M30 728 H810" fill="none" stroke="#D5E1EA" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="754" width="111" height="50" fill="#E7F6F1" rx="25"/>
+<text x="85" y="787" font-size="22" font-weight="700" fill="#006C61" text-anchor="middle">销毁</text>
+<text x="160" y="788" font-size="25" font-weight="700" fill="#102F47" text-anchor="start">密钥退役时，分开核对三件事</text>
+<rect x="30" y="829" width="252" height="134" fill="#E7F6F1" rx="12"/>
+<circle cx="62" cy="863" r="15" fill="#006C61"/>
+<text x="62" y="869" font-size="17" font-weight="700" fill="white" text-anchor="middle">1</text>
+<text x="86" y="870" font-size="21" font-weight="700" fill="#006C61" text-anchor="start">停用旧密钥</text>
+<text x="156" y="909" font-size="19" font-weight="400" fill="#102F47" text-anchor="middle">在 IAM 停用旧密钥</text>
+<text x="156" y="939" font-size="19" font-weight="400" fill="#102F47" text-anchor="middle">验证失效后再删除</text>
+<rect x="294" y="829" width="252" height="134" fill="#E7F6F1" rx="12"/>
+<circle cx="326" cy="863" r="15" fill="#006C61"/>
+<text x="326" y="869" font-size="17" font-weight="700" fill="white" text-anchor="middle">2</text>
+<text x="350" y="870" font-size="21" font-weight="700" fill="#006C61" text-anchor="start">清理副本</text>
+<text x="420" y="909" font-size="19" font-weight="400" fill="#102F47" text-anchor="middle">清除文件与历史版本</text>
+<text x="420" y="939" font-size="19" font-weight="400" fill="#102F47" text-anchor="middle">按保留策略处理备份</text>
+<rect x="558" y="829" width="252" height="134" fill="#E7F6F1" rx="12"/>
+<circle cx="590" cy="863" r="15" fill="#006C61"/>
+<text x="590" y="869" font-size="17" font-weight="700" fill="white" text-anchor="middle">3</text>
+<text x="614" y="870" font-size="21" font-weight="700" fill="#006C61" text-anchor="start">核查已有会话</text>
+<text x="684" y="909" font-size="19" font-weight="400" fill="#102F47" text-anchor="middle">若曾换取临时凭据</text>
+<text x="684" y="939" font-size="19" font-weight="400" fill="#102F47" text-anchor="middle">另行处置相关会话</text>
+<rect x="30" y="985" width="780" height="106" fill="#102F47" rx="12"/>
+<text x="52" y="1027" font-size="24" font-weight="700" fill="white" text-anchor="start">删掉一份配置，其他副本仍可能用于认证。</text>
+<text x="52" y="1065" font-size="20" font-weight="400" fill="#CCDFEB" text-anchor="start">在签发方停用旧密钥，也不会自动擦除各处保存的明文。</text>
+</g></svg>

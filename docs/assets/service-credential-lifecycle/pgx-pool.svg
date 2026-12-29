@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1210" viewBox="0 0 840 1210" role="img"><title>借了 100 次连接，要读几次 Vault？</title><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1210" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">服务凭据安全   /   pgxpool  ·  建连时序</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">08   /   12</text>
+<text x="30" y="106" font-size="36" font-weight="700" fill="#102F47" text-anchor="start">借了 100 次连接，要读几次 Vault？</text>
+<text x="30" y="151" font-size="21" font-weight="400" fill="#415D70" text-anchor="start">示例从池里已有 10 条空闲连接开始，只统计后续的取密次数。</text>
+<rect x="31.0" y="190" width="154" height="62" rx="12" fill="#102F47"/>
+<text x="108" y="229" font-size="22" font-weight="700" fill="white" text-anchor="middle">订单服务</text>
+<path d="M108 254 V1026" fill="none" stroke="#B1C5D1" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="231.5" y="190" width="181" height="62" rx="12" fill="#102F47"/>
+<text x="322" y="229" font-size="22" font-weight="700" fill="white" text-anchor="middle">pgxpool</text>
+<path d="M322 254 V1026" fill="none" stroke="#B1C5D1" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="468.5" y="190" width="155" height="62" rx="12" fill="#102F47"/>
+<text x="546" y="229" font-size="22" font-weight="700" fill="white" text-anchor="middle">Vault</text>
+<path d="M546 254 V1026" fill="none" stroke="#B1C5D1" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="660.0" y="190" width="154" height="62" rx="12" fill="#102F47"/>
+<text x="737" y="229" font-size="22" font-weight="700" fill="white" text-anchor="middle">PostgreSQL</text>
+<path d="M737 254 V1026" fill="none" stroke="#B1C5D1" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="30" y="279" width="780" height="59" rx="9" fill="#EAF2FB"/>
+<text x="49" y="317" font-size="22" font-weight="700" fill="#225985" text-anchor="start">逐次借出，用完即还，重复 100 次</text>
+<text x="789" y="317" font-size="21" font-weight="700" fill="#225985" text-anchor="end">取密 0 次</text>
+<text x="215.0" y="388" font-size="19" font-weight="700" fill="#225985" text-anchor="middle">Acquire()</text>
+<path d="M108 402 L322 402" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 402 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.0" y="447" font-size="19" font-weight="700" fill="#225985" text-anchor="middle">返回池中连接</text>
+<path d="M322 461 L108 461" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 461 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.0" y="506" font-size="19" font-weight="700" fill="#225985" text-anchor="middle">Release()</text>
+<path d="M108 520 L322 520" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 520 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="462" y="375" width="338" height="114" rx="12" fill="#F4F8FB"/>
+<text x="631" y="421" font-size="20" font-weight="400" fill="#415D70" text-anchor="middle">没有新建物理连接</text>
+<text x="631" y="460" font-size="20" font-weight="400" fill="#415D70" text-anchor="middle">不触发 BeforeConnect</text>
+<rect x="30" y="562" width="780" height="59" rx="9" fill="#E7F6F1"/>
+<text x="49" y="600" font-size="22" font-weight="700" fill="#006C61" text-anchor="start">池从 10 条扩到 15 条，下方流程执行 5 次</text>
+<text x="789" y="600" font-size="21" font-weight="700" fill="#006C61" text-anchor="end">取密 5 次</text>
+<text x="215.0" y="670" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">需要新连接</text>
+<path d="M108 684 L322 684" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 684 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232" y="703" width="180" height="43" rx="7" fill="#E7F6F1"/>
+<text x="322" y="732" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">BeforeConnect</text>
+<text x="434.0" y="777" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">读取当前凭据</text>
+<path d="M322 791 L546 791" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M546 791 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="434.0" y="834" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">返回用户名和密码</text>
+<path d="M546 848 L322 848" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 848 l9 -7 m-9 7 l9 7" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="863" width="269" height="32" rx="0" fill="white"/>
+<text x="529.5" y="888" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">用本次配置发起数据库认证</text>
+<path d="M322 902 L737 902" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M737 902 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="395" y="922" width="269" height="32" rx="0" fill="white"/>
+<text x="529.5" y="947" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">认证成功</text>
+<path d="M737 961 L322 961" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 961 l9 -7 m-9 7 l9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.0" y="1006" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">交付新连接</text>
+<path d="M322 1020 L108 1020" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 1020 l9 -7 m-9 7 l9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="1064" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1107" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">只在新建物理连接前，才触发 BeforeConnect</text>
+<text x="54" y="1145" font-size="20" font-weight="400" fill="#CCDFEB" text-anchor="start">这里假设建连一次成功，没有额外的连接淘汰、补建或重试。</text>
+</g></svg>

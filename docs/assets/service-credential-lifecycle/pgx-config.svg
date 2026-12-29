@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>回调返回了，密码还留在哪里？</title><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1120" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">服务凭据安全   /   pgx v5.7.2  ·  内存中的凭据</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">09   /   12</text>
+<text x="30" y="106" font-size="36" font-weight="700" fill="#102F47" text-anchor="start">回调返回了，密码还留在哪里？</text>
+<text x="30" y="151" font-size="22" font-weight="400" fill="#415D70" text-anchor="start">沿着本次建连使用的配置，追踪 Password 字段。</text>
+<rect x="30" y="196" width="326" height="121" rx="12" fill="#EAF2FB"/>
+<text x="51" y="237" font-size="22" font-weight="700" fill="#225985" text-anchor="start">连接池的基础配置</text>
+<rect x="46" y="256" width="294" height="45" rx="7" fill="white"/>
+<text x="193.0" y="286" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Password 为空</text>
+<rect x="484" y="196" width="326" height="121" rx="12" fill="#EAF2FB"/>
+<text x="505" y="237" font-size="22" font-weight="700" fill="#225985" text-anchor="start">本次建连的配置</text>
+<rect x="500" y="256" width="294" height="45" rx="7" fill="white"/>
+<text x="647.0" y="286" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Password 为空</text>
+<path d="M365 256 L475 256" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475 256 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="239" font-size="19" font-weight="700" fill="#225985" text-anchor="middle">Copy()</text>
+<path d="M647 326 L647 454" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M647 454 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="526" y="392" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">BeforeConnect</text>
+<rect x="33.0" y="477" width="246" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(156 507)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="156" y="555" font-size="22" font-weight="700" fill="#006C61" text-anchor="middle">Vault</text>
+<text x="381.0" y="511" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">返回本次密码</text>
+<path d="M287 525 L475 525" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475 525 l-9 -7 m9 7 l-9 7" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="484" y="464" width="326" height="121" rx="12" fill="#FFF0E8"/>
+<text x="505" y="505" font-size="22" font-weight="700" fill="#AA4126" text-anchor="start">回调写入 cfg</text>
+<rect x="500" y="524" width="294" height="45" rx="7" fill="white"/>
+<text x="647.0" y="554" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">Password 已赋值</text>
+<path d="M647 594 V652 H413" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413 652 L413 734" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413 734 l-7 -9 m7 9 l7 -9" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="642" font-size="24" font-weight="700" fill="#102F47" text-anchor="start">pgx.ConnectConfig</text>
+<text x="32" y="683" font-size="21" font-weight="400" fill="#415D70" text-anchor="start">复制已填入密码的配置</text>
+<rect x="30" y="742" width="780" height="203" rx="15" fill="#F1F5F8"/>
+<text x="52" y="786" font-size="23" font-weight="700" fill="#102F47" text-anchor="start">查询结束后，物理连接回到池里</text>
+<rect x="52" y="818" width="209" height="96" rx="12" fill="#102F47"/>
+<text x="156" y="876" font-size="24" font-weight="700" fill="white" text-anchor="middle">pgx.Conn</text>
+<text x="360.0" y="866" font-size="19" font-weight="700" fill="#225985" text-anchor="middle">持有 config</text>
+<path d="M271 880 L449 880" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M449 880 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="461" y="805" width="328" height="121" rx="12" fill="#FFF0E8"/>
+<text x="482" y="846" font-size="22" font-weight="700" fill="#AA4126" text-anchor="start">连接保存的配置</text>
+<rect x="477" y="865" width="296" height="45" rx="7" fill="white"/>
+<text x="625.0" y="895" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">Password 仍有值</text>
+<rect x="30" y="982" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1025" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">连接池的基础配置没有密码，池中连接仍然引用密码</text>
+<text x="54" y="1063" font-size="20" font-weight="400" fill="#CCDFEB" text-anchor="start">图中箭头表示配置和字段的传递，不代表每次复制都会新增一份密码字节。</text>
+</g></svg>

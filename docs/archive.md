@@ -47,6 +47,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### Securing Credentials Throughout the Data Lifecycle
+
+2026-12-27 · Trace who can read a credential and where copies survive, from creation to destruction. Use workload identity to obtain short-lived credentials whenever possible. For static secrets, centralize delivery, load them on demand and automate rotation.
+
+[English](/posts/service-credential-lifecycle-en/) · [中文原文](/posts/service-credential-lifecycle/)
+
+---
+
 ### Layer 7 Egress Security and the Limits of SNI Filtering
 
 2026-12-27 · An egress firewall can log an approved hostname even when an HTTP request targets another site. Compare forward proxies, SNI filtering and TLS inspection, then see which checks can distinguish a certificate error from a request routed to the wrong tenant.

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1180" viewBox="0 0 840 1180" role="img"><title>Who rotates a static access key?</title><g font-family="Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1180" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Credential security   /   Static credentials in Vault</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">04   /   12</text>
+<text x="30" y="106" font-size="34" font-weight="700" fill="#102F47" text-anchor="start">Who rotates a static access key?</text>
+<text x="32" y="155" font-size="20" font-weight="400" fill="#415D70" text-anchor="start">People approve access. A scheduled job delivers the key over TLS.</text>
+<path d="M34 204 L79 204" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79 204 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="90" y="211" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Key pair</text>
+<path d="M312 204 L360 204" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360 204 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="373" y="211" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Control</text>
+<path d="M577 204 L625 204" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M625 204 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="211" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Query</text>
+<path d="M30 249H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="299" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">Rotation</text>
+<text x="180" y="299" font-size="20" font-weight="400" fill="#102F47" text-anchor="start">Issue B while A remains valid</text>
+<rect x="34.0" y="391" width="192" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(130 421)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="130" y="469" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Provider</text>
+<rect x="324.0" y="391" width="192" height="96" rx="13" fill="#EAF2FB"/>
+<g transform="translate(420 421)" fill="none" stroke="#225985" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="420" y="469" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Rotation job</text>
+<rect x="614.0" y="391" width="192" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(710 421)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="710" y="469" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Vault KV v2</text>
+<path d="M318 413 L232 413" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 413 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="391" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Get B</text>
+<path d="M232 463 L318 463" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 463 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="497" font-size="18" font-weight="700" fill="#BA421D" text-anchor="middle">Key B</text>
+<path d="M522 438 L608 438" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 438 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565" y="413" font-size="18" font-weight="700" fill="#BA421D" text-anchor="middle">Store B</text>
+<text x="130" y="537" font-size="18" font-weight="400" fill="#415D70" text-anchor="middle">Issue and revoke</text>
+<text x="420" y="537" font-size="18" font-weight="400" fill="#415D70" text-anchor="middle">Log ID and result</text>
+<text x="710" y="537" font-size="18" font-weight="400" fill="#415D70" text-anchor="middle">Fixed path</text>
+<path d="M30 586 H570" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="638" font-size="20" font-weight="700" fill="#006C61">Lookup</text>
+<text x="180" y="638" font-size="20" fill="#102F47">Fetch credentials and authenticate</text>
+<rect x="34" y="730" width="192" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(130 760)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="130" y="808" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Archive API</text>
+<rect x="614" y="730" width="192" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(710 760)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="710" y="808" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Order service</text>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M776 722V554 m-7 9 l7 -9 l7 9" stroke="#225985"/>
+<path d="M639 554V722 m-7 -9 l7 9 l7 -9" stroke="#BA421D"/>
+<path d="M604 753H235 m9 -7 l-9 7 l9 7 M235 807H604 m-9 -7 l9 7 l-9 7" stroke="#006C61"/>
+</g>
+<g text-anchor="middle" font-weight="700">
+<text x="708" y="602" font-size="18" fill="#225985">Read version</text>
+<text x="708" y="696" font-size="18" fill="#BA421D">Fetch key B</text>
+<text x="420" y="733" font-size="20" fill="#006C61">Authenticate and look up order</text>
+<text x="420" y="842" font-size="18" fill="#006C61">Return result</text>
+</g>
+<text x="130" y="870" font-size="18" fill="#415D70" text-anchor="middle">Authorize</text>
+<text x="710" y="870" font-size="18" fill="#415D70" text-anchor="middle">Key in memory</text>
+<path d="M30 915H810" stroke="#D0DDE4" stroke-width="2"/>
+<text x="420" y="969" font-size="20" font-weight="400" fill="#102F47" text-anchor="middle">After all instances switch and A requests finish, the job retires A at the provider.</text>
+<rect x="30" y="1035" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1078" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Operators can check results without seeing secrets</text>
+<text x="54" y="1116" font-size="18" font-weight="400" fill="#CCDFEB" text-anchor="start">Vault KV v2 stores key versions. The order service authenticates to the archive API.</text>
+</g></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="930" viewBox="0 0 840 930" role="img"><title>连接可以复用，密码在新建连接时取</title><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="930" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">服务凭据安全   /   数据库密码</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">07   /   12</text>
+<text x="30" y="106" font-size="36" font-weight="700" fill="#102F47" text-anchor="start">连接可以复用，密码在新建连接时取</text>
+<text x="32" y="153" font-size="22" font-weight="400" fill="#415D70" text-anchor="start">复用空闲连接时无须取密。扩容或断线重连时，按需获取当前密码。</text>
+<rect x="30" y="191" width="780" height="70" rx="12" fill="#102F47"/>
+<text x="420" y="236" font-size="25" font-weight="700" fill="white" text-anchor="middle">本次查询需要新建物理连接吗？</text>
+<path d="M205 261 L205 321" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 321 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 261 L608 321" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 321 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="301" font-size="21" font-weight="700" fill="#225985" text-anchor="middle">否</text>
+<text x="644" y="301" font-size="21" font-weight="700" fill="#225985" text-anchor="middle">是</text>
+<rect x="30" y="331" width="350" height="100" rx="12" fill="#EAF2FB"/>
+<text x="205.0" y="371" font-size="24" font-weight="700" fill="#225985" text-anchor="middle">复用已认证的连接</text>
+<text x="205.0" y="406" font-size="20" font-weight="400" fill="#102F47" text-anchor="middle">无须再取一次密码</text>
+<rect x="406" y="331" width="404" height="100" rx="12" fill="#E7F6F1"/>
+<text x="608.0" y="371" font-size="24" font-weight="700" fill="#006C61" text-anchor="middle">用服务身份访问固定路径</text>
+<text x="608.0" y="406" font-size="20" font-weight="400" fill="#102F47" text-anchor="middle">读取此刻有效的密码</text>
+<path d="M608 440 L608 479" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 479 l-7 -9 m7 9 l7 -9" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="406" y="489" width="404" height="100" rx="12" fill="#E7F6F1"/>
+<text x="608.0" y="529" font-size="24" font-weight="700" fill="#006C61" text-anchor="middle">驱动发起数据库认证</text>
+<text x="608.0" y="564" font-size="20" font-weight="400" fill="#102F47" text-anchor="middle">认证后检查密码是否仍被保留</text>
+<path d="M205 442 V632 H420" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 442 L205 556" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 556 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 600 V632 H420" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 632 L420 665" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 665 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="674" width="780" height="75" rx="12" fill="#EAF2FB"/>
+<text x="420" y="721" font-size="23" font-weight="700" fill="#225985" text-anchor="middle">执行查询，用完归还连接。下次新建时再取最新密码。</text>
+<rect x="30" y="790" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="833" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">按需读取 ≠ 认证后内存中没有密码</text>
+<text x="54" y="871" font-size="20" font-weight="400" fill="#CCDFEB" text-anchor="start">检查驱动是否保留副本。要求业务进程看不到密码时，由独立代理建连。</text>
+</g></svg>

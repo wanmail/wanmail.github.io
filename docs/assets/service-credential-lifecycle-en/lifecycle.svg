@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1350" viewBox="0 0 840 1350" role="img"><title>Who handles the key to the archive?</title><g font-family="Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1350" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Credential security   /   Keyless access with EKS IRSA</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">03   /   12</text>
+<text x="30" y="106" font-size="34" font-weight="700" fill="#102F47" text-anchor="start">Who handles the key to the archive?</text>
+<path d="M34 150 L82 150" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82 150 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="94" y="157" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Long-lived key</text>
+<path d="M243 150 L291 150" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291 150 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="304" y="157" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Signed request</text>
+<g transform="translate(474 150)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="495" y="157" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Possible copy</text>
+<path d="M640 150 L683 150" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M683 150 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="694" y="157" font-size="18" font-weight="400" fill="#102F47" text-anchor="start">Temporary key</text>
+<path d="M30 185H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="222" font-size="25" font-weight="700" fill="#AA4126" text-anchor="start">Before</text>
+<text x="147" y="222" font-size="20" font-weight="700" fill="#102F47" text-anchor="start">People pass a long-lived key from team to team</text>
+<rect x="35.0" y="319" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(112 349)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="112" y="397" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">AWS IAM</text>
+<rect x="240.0" y="319" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(317 349)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-16 15 C-16 -1 16 -1 16 15Z M0 -17 A8 8 0 1 0 .1 -17Z"/></g>
+<text x="317" y="397" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Admin</text>
+<rect x="445.0" y="319" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(522 349)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-16 15 C-16 -1 16 -1 16 15Z M0 -17 A8 8 0 1 0 .1 -17Z"/></g>
+<text x="522" y="397" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Developer</text>
+<rect x="650.0" y="319" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(727 349)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-16 15 C-16 -1 16 -1 16 15Z M0 -17 A8 8 0 1 0 .1 -17Z"/></g>
+<text x="727" y="397" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Operator</text>
+<rect x="229.0" y="245" width="176" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(249.0 268)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="331" y="275" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">CSV file</text>
+<path d="M317 291V317" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<rect x="434.0" y="245" width="176" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(454.0 268)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="536" y="275" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Local .env</text>
+<path d="M522 291V317" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<rect x="639.0" y="245" width="176" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(659.0 268)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="741" y="275" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Chat log</text>
+<path d="M727 291V317" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<text x="112" y="278" font-size="18" font-weight="700" fill="#415D70" text-anchor="middle">Issue key</text>
+<path d="M194.0 367 L235.0 367" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.0 367 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M399.0 367 L440.0 367" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440.0 367 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M604.0 367 L645.0 367" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645.0 367 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M727 419 L727 474" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M727 474 l-7 -9 m7 9 l7 -9" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="699" y="453" font-size="18" font-weight="700" fill="#AA4126" text-anchor="end">Enter</text>
+<rect x="35.0" y="478" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(112 508)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="112" y="556" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">S3</text>
+<rect x="240.0" y="478" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(317 508)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="317" y="556" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Order service</text>
+<rect x="445.0" y="478" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(522 508)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="522" y="556" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">K8s Secret</text>
+<rect x="650.0" y="478" width="154" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(727 508)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="727" y="556" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">CI/CD</text>
+<path d="M645.0 526 L604.0 526" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M604.0 526 l9 -7 m-9 7 l9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440.0 526 L399.0 526" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M399.0 526 l9 -7 m-9 7 l9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.0 526 L194.0 526" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194.0 526 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="229.0" y="602" width="176" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(249.0 625)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="331" y="632" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Memory</text>
+<path d="M317 576V602" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<rect x="434.0" y="602" width="176" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(454.0 625)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="536" y="632" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">etcd backup</text>
+<path d="M522 576V602" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<rect x="639.0" y="602" width="176" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(659.0 625)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="741" y="632" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">CI variables</text>
+<path d="M727 576V602" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<text x="112" y="633" font-size="18" font-weight="700" fill="#415D70" text-anchor="middle">Verify signature</text>
+<path d="M30 679H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="726" font-size="25" font-weight="700" fill="#006C61" text-anchor="start">After</text>
+<text x="147" y="726" font-size="20" font-weight="700" fill="#102F47" text-anchor="start">The pod exchanges its identity token for credentials</text>
+<rect x="40.0" y="814" width="188" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(134 844)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="134" y="892" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">Kubernetes</text>
+<rect x="326.0" y="814" width="188" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(420 844)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="420" y="892" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Service SDK</text>
+<rect x="612.0" y="814" width="188" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(706 844)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="706" y="892" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">AWS STS</text>
+<path d="M234 861 L319 861" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M319 861 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="277" y="798" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">Service account token</text>
+<path d="M521 832 L603 832" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M603 832 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="561" y="797" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">Send token</text>
+<path d="M603 898 L521 898" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M521 898 l9 -7 m-9 7 l9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="942" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">Temporary keys</text>
+<path d="M420 918 V1074" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 1074 L601 1074" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M601 1074 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="1053" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Signed request</text>
+<rect x="612.0" y="1026" width="188" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(706 1056)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="706" y="1104" font-size="20" font-weight="700" fill="#102F47" text-anchor="middle">S3</text>
+<rect x="63.0" y="949" width="168" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(83.0 972)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="161" y="979" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Pod token file</text>
+<path d="M147 915V948" stroke="#BA421D" stroke-dasharray="5 4" stroke-width="2.5"/>
+<path d="M326 906 L300 941 V1101 H277" stroke="#AA4126" fill="none" stroke-width="2.5" stroke-dasharray="5 4"/>
+<rect x="46.0" y="1078" width="228" height="46" rx="8" fill="#FFF0E8"/>
+<g transform="translate(66.0 1101)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 -11H3L9 -5V11H-8Z M3 -11V-5H9 M-3 0H4M-3 5H4"/></g>
+<text x="174" y="1108" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">SDK memory</text>
+<text x="706" y="1161" font-size="18" font-weight="700" fill="#102F47" text-anchor="middle">Verify and authorize</text>
+<text x="420" y="1204" font-size="18" font-weight="400" fill="#415D70" text-anchor="middle">STS issues an ID, a secret and a session token. Only the signature, ID and token travel to S3.</text>
+<rect x="30" y="1226" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1269" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">No long-lived cloud key in the order service</text>
+<text x="54" y="1307" font-size="18" font-weight="400" fill="#CCDFEB" text-anchor="start">Protect the pod identity. An attacker controlling the pod may keep getting fresh keys.</text>
+</g></svg>

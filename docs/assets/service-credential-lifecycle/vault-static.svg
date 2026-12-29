@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1180" viewBox="0 0 840 1180" role="img"><title>服务商只发静态密钥，谁负责换？</title><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1180" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">服务凭据安全   /   静态凭据  ·  Vault 托管</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">04   /   12</text>
+<text x="30" y="106" font-size="36" font-weight="700" fill="#102F47" text-anchor="start">服务商只发静态密钥，谁负责换？</text>
+<text x="32" y="155" font-size="21" font-weight="400" fill="#415D70" text-anchor="start">订单服务查询历史归档。人工审批权限，轮转任务通过 TLS 交付密钥。</text>
+<path d="M34 204 L79 204" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79 204 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="90" y="211" font-size="19" font-weight="400" fill="#102F47" text-anchor="start">传递 AK/SK</text>
+<path d="M312 204 L360 204" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360 204 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="373" y="211" font-size="19" font-weight="400" fill="#102F47" text-anchor="start">管理操作</text>
+<path d="M577 204 L625 204" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M625 204 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="211" font-size="19" font-weight="400" fill="#102F47" text-anchor="start">业务请求</text>
+<path d="M30 249H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="299" font-size="25" font-weight="700" fill="#006C61" text-anchor="start">定时轮转</text>
+<text x="180" y="299" font-size="21" font-weight="400" fill="#102F47" text-anchor="start">创建新密钥 B，旧密钥 A 暂时有效</text>
+<rect x="34.0" y="391" width="192" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(130 421)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="130" y="469" font-size="22" font-weight="700" fill="#102F47" text-anchor="middle">服务商</text>
+<rect x="324.0" y="391" width="192" height="96" rx="13" fill="#EAF2FB"/>
+<g transform="translate(420 421)" fill="none" stroke="#225985" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="420" y="469" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">轮转任务</text>
+<rect x="614.0" y="391" width="192" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(710 421)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="710" y="469" font-size="22" font-weight="700" fill="#006C61" text-anchor="middle">Vault KV v2</text>
+<path d="M318 413 L232 413" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 413 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="391" font-size="19" font-weight="700" fill="#225985" text-anchor="middle">申请 B</text>
+<path d="M232 463 L318 463" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 463 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="275" y="497" font-size="19" font-weight="700" fill="#BA421D" text-anchor="middle">返回 B</text>
+<path d="M522 438 L608 438" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 438 l-9 -7 m9 7 l-9 7" fill="none" stroke="#BA421D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565" y="413" font-size="19" font-weight="700" fill="#BA421D" text-anchor="middle">写入 B</text>
+<text x="130" y="537" font-size="19" font-weight="400" fill="#415D70" text-anchor="middle">签发和停用密钥</text>
+<text x="420" y="537" font-size="19" font-weight="400" fill="#415D70" text-anchor="middle">只记 ID 和结果</text>
+<text x="710" y="537" font-size="19" font-weight="400" fill="#415D70" text-anchor="middle">固定路径</text>
+<path d="M30 586 H570" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="638" font-size="25" font-weight="700" fill="#006C61">业务调用</text>
+<text x="180" y="638" font-size="21" fill="#102F47">订单服务获取凭据，向归档服务认证</text>
+<rect x="34" y="730" width="192" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(130 760)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="130" y="808" font-size="22" font-weight="700" fill="#102F47" text-anchor="middle">归档服务</text>
+<rect x="614" y="730" width="192" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(710 760)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="710" y="808" font-size="22" font-weight="700" fill="#006C61" text-anchor="middle">订单服务</text>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M776 722V554 m-7 9 l7 -9 l7 9" stroke="#225985"/>
+<path d="M639 554V722 m-7 -9 l7 9 l7 -9" stroke="#BA421D"/>
+<path d="M604 753H235 m9 -7 l-9 7 l9 7 M235 807H604 m-9 -7 l9 7 l-9 7" stroke="#006C61"/>
+</g>
+<g text-anchor="middle" font-weight="700">
+<text x="708" y="602" font-size="19" fill="#225985">检查版本</text>
+<text x="708" y="696" font-size="19" fill="#BA421D">获取凭据 B</text>
+<text x="420" y="733" font-size="21" fill="#006C61">使用当前凭据认证并查询订单</text>
+<text x="420" y="842" font-size="20" fill="#006C61">返回查询结果</text>
+</g>
+<text x="130" y="870" font-size="19" fill="#415D70" text-anchor="middle">校验权限</text>
+<text x="710" y="870" font-size="19" fill="#415D70" text-anchor="middle">凭据保存在内存中</text>
+<path d="M30 915H810" stroke="#D0DDE4" stroke-width="2"/>
+<text x="420" y="969" font-size="21" font-weight="400" fill="#102F47" text-anchor="middle">实例全部切换到 B、旧请求结束后，轮转任务通知服务商停用 A。</text>
+<rect x="30" y="1035" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1078" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">人不经手明文，业务只调用查询接口</text>
+<text x="54" y="1116" font-size="20" font-weight="400" fill="#CCDFEB" text-anchor="start">Vault KV v2 保存凭据及其版本，订单服务使用凭据向归档服务认证。</text>
+</g></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="930" viewBox="0 0 840 930" role="img"><title>When should the pool fetch a password?</title><g font-family="Arial,sans-serif">
+<rect x="0" y="0" width="840" height="930" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Credential security   /   Database passwords</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">07   /   12</text>
+<text x="30" y="106" font-size="34" font-weight="700" fill="#102F47" text-anchor="start">When should the pool fetch a password?</text>
+<text x="32" y="153" font-size="20" font-weight="400" fill="#415D70" text-anchor="start">Fetch the password when the pool grows or reconnects.</text>
+<rect x="30" y="191" width="780" height="70" rx="12" fill="#102F47"/>
+<text x="420" y="236" font-size="20" font-weight="700" fill="white" text-anchor="middle">Does this query need a new physical connection?</text>
+<path d="M205 261 L205 321" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 321 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 261 L608 321" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 321 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="301" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">No</text>
+<text x="644" y="301" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Yes</text>
+<rect x="30" y="331" width="350" height="100" rx="12" fill="#EAF2FB"/>
+<text x="205.0" y="371" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Reuse an open connection</text>
+<text x="205.0" y="406" font-size="18" font-weight="400" fill="#102F47" text-anchor="middle">No password lookup</text>
+<rect x="406" y="331" width="404" height="100" rx="12" fill="#E7F6F1"/>
+<text x="608.0" y="371" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Use service identity at a fixed path</text>
+<text x="608.0" y="406" font-size="18" font-weight="400" fill="#102F47" text-anchor="middle">Read the current password</text>
+<path d="M608 440 L608 479" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 479 l-7 -9 m7 9 l7 -9" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="406" y="489" width="404" height="100" rx="12" fill="#E7F6F1"/>
+<text x="608.0" y="529" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Driver authenticates to the database</text>
+<text x="608.0" y="564" font-size="18" font-weight="400" fill="#102F47" text-anchor="middle">Check for retained copies after login</text>
+<path d="M205 442 V632 H420" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 442 L205 556" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 556 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608 600 V632 H420" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 632 L420 665" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420 665 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="674" width="780" height="75" rx="12" fill="#EAF2FB"/>
+<text x="420" y="721" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Run the query and return the connection to the pool.</text>
+<rect x="30" y="790" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="833" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">A driver may retain the password after login</text>
+<text x="54" y="871" font-size="18" font-weight="400" fill="#CCDFEB" text-anchor="start">Inspect the driver. If the app must never see the password, move login to a separate proxy.</text>
+</g></svg>

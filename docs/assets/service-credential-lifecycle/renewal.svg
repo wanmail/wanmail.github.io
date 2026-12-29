@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>Agent 被投毒，两种令牌同时泄露</title><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1120" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="20" font-weight="700" fill="#006C61" text-anchor="start">服务凭据安全   /   Agent 与 OAuth</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">12   /   12</text>
+<text x="30" y="106" font-size="36" font-weight="700" fill="#102F47" text-anchor="start">Agent 被投毒，两种令牌同时泄露</text>
+<text x="32" y="154" font-size="21" font-weight="400" fill="#415D70" text-anchor="start">客服通过 OAuth 授权 Agent 同步工单，部署时无需配置长期 API Key。</text>
+<path d="M30 190H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="237" font-size="25" font-weight="700" fill="#006C61" text-anchor="start">正常运行</text>
+<text x="177" y="237" font-size="22" font-weight="400" fill="#102F47" text-anchor="start">两种令牌分别交给谁？</text>
+<rect x="34.0" y="322" width="200" height="96" rx="13" fill="#EAF2FB"/>
+<g transform="translate(134 352)" fill="none" stroke="#225985" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="134" y="400" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">Agent</text>
+<rect x="605.5" y="263" width="201" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(706 293)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9 -7A7 7 0 1 0 -9 7A7 7 0 1 0 -9 -7M-2 0H16V6M10 0V4"/></g>
+<text x="706" y="341" font-size="22" font-weight="700" fill="#102F47" text-anchor="middle">授权服务</text>
+<rect x="605.5" y="421" width="201" height="96" rx="13" fill="#F0F4F7"/>
+<g transform="translate(706 451)" fill="none" stroke="#102F47" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="706" y="499" font-size="22" font-weight="700" fill="#102F47" text-anchor="middle">工单系统</text>
+<path d="M243 332 L596 332" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596 332 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="311" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">Refresh Token</text>
+<path d="M596 367 L243 367" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243 367 l9 -7 m-9 7 l9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="397" font-size="19" font-weight="700" fill="#006C61" text-anchor="middle">返回新的 Access Token</text>
+<path d="M134 428V478H248" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 478 L596 478" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596 478 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="459" font-size="22" font-weight="700" fill="#225985" text-anchor="middle">Access Token</text>
+<text x="420" y="512" font-size="19" font-weight="400" fill="#415D70" text-anchor="middle">请求读取工单</text>
+<path d="M30 551H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="599" font-size="25" font-weight="700" fill="#AA4126" text-anchor="start">依赖被投毒</text>
+<text x="201" y="599" font-size="21" font-weight="400" fill="#102F47" text-anchor="start">假设恶意代码可以读取并导出两种令牌</text>
+<rect x="31" y="640" width="520" height="306" rx="15" fill="#FFF9F6"/>
+<rect x="31" y="640" width="520" height="306" rx="15" stroke="#AA4126" stroke-dasharray="7 6" fill="none" stroke-width="2"/>
+<text x="54" y="681" font-size="22" font-weight="700" fill="#102F47" text-anchor="start">Agent 进程</text>
+<rect x="49" y="731" width="201" height="61" rx="10" fill="#FFF0E8"/>
+<text x="149" y="769" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">Access Token</text>
+<path d="M258 762 L340 762" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 762 l-9 -7 m9 7 l-9 7" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="49" y="833" width="201" height="61" rx="10" fill="#FFF0E8"/>
+<text x="149" y="871" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">Refresh Token</text>
+<path d="M258 864 L340 864" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 864 l-9 -7 m9 7 l-9 7" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="298" y="823" font-size="19" font-weight="700" fill="#AA4126" text-anchor="middle">读取</text>
+<rect x="350" y="721" width="178" height="187" rx="10" fill="#FFF0E8"/>
+<g transform="translate(439 774)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -10H17V14H-17Z M0 -17V-10 M-20 -3V6 M20 -3V6 M-7 -2V2M7 -2V2M-5 8H5"/></g>
+<text x="439" y="827" font-size="22" font-weight="700" fill="#AA4126" text-anchor="middle">被投毒的</text>
+<text x="439" y="862" font-size="22" font-weight="700" fill="#AA4126" text-anchor="middle">依赖包</text>
+<path d="M536 813 L635 813" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M635 813 l-9 -7 m9 7 l-9 7" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="792" font-size="20" font-weight="700" fill="#AA4126" text-anchor="middle">导出</text>
+<rect x="645.0" y="765" width="164" height="96" rx="13" fill="#FFF0E8"/>
+<g transform="translate(727 795)" fill="none" stroke="#AA4126" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -15H18V-2H-18Z M-18 3H18V16H-18Z M-11 -8H-8M-11 10H-8"/></g>
+<text x="727" y="843" font-size="22" font-weight="700" fill="#AA4126" text-anchor="middle">外部主机</text>
+<text x="728" y="900" font-size="19" font-weight="700" fill="#AA4126" text-anchor="middle">两种令牌</text>
+<rect x="30" y="990" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1033" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">Access Token 过期后，泄露的凭据还能用吗？</text>
+<text x="54" y="1071" font-size="20" font-weight="400" fill="#CCDFEB" text-anchor="start">授权服务会接受外部主机提交的 Refresh Token 吗？</text>
+</g></svg>

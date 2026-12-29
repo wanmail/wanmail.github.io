@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>Who retains the password after login?</title><g font-family="Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1120" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Credential security   /   pgx v5.7.2 and memory</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">09   /   12</text>
+<text x="30" y="106" font-size="34" font-weight="700" fill="#102F47" text-anchor="start">Who retains the password after login?</text>
+<text x="30" y="151" font-size="20" font-weight="400" fill="#415D70" text-anchor="start">Follow the Password field through one connection attempt.</text>
+<rect x="30" y="196" width="326" height="121" rx="12" fill="#EAF2FB"/>
+<text x="51" y="237" font-size="20" font-weight="700" fill="#225985" text-anchor="start">Pool base config</text>
+<rect x="46" y="256" width="294" height="45" rx="7" fill="white"/>
+<text x="193.0" y="286" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Password empty</text>
+<rect x="484" y="196" width="326" height="121" rx="12" fill="#EAF2FB"/>
+<text x="505" y="237" font-size="20" font-weight="700" fill="#225985" text-anchor="start">Connection config</text>
+<rect x="500" y="256" width="294" height="45" rx="7" fill="white"/>
+<text x="647.0" y="286" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Password empty</text>
+<path d="M365 256 L475 256" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475 256 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="239" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Copy()</text>
+<path d="M647 326 L647 454" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M647 454 l-7 -9 m7 9 l7 -9" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="526" y="392" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">BeforeConnect</text>
+<rect x="33.0" y="477" width="246" height="96" rx="13" fill="#E7F6F1"/>
+<g transform="translate(156 507)" fill="none" stroke="#006C61" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-17 -11C-17 -19 17 -19 17 -11S-17 -3 -17 -11V11C-17 19 17 19 17 11V-11 M-17 0C-17 8 17 8 17 0"/></g>
+<text x="156" y="555" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Vault</text>
+<text x="381.0" y="511" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Password</text>
+<path d="M287 525 L475 525" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475 525 l-9 -7 m9 7 l-9 7" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="484" y="464" width="326" height="121" rx="12" fill="#FFF0E8"/>
+<text x="505" y="505" font-size="20" font-weight="700" fill="#AA4126" text-anchor="start">Update cfg</text>
+<rect x="500" y="524" width="294" height="45" rx="7" fill="white"/>
+<text x="647.0" y="554" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Password set</text>
+<path d="M647 594 V652 H413" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413 652 L413 734" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413 734 l-7 -9 m7 9 l7 -9" fill="none" stroke="#AA4126" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="642" font-size="20" font-weight="700" fill="#102F47" text-anchor="start">pgx.ConnectConfig</text>
+<text x="32" y="683" font-size="20" font-weight="400" fill="#415D70" text-anchor="start">Copy config with password</text>
+<rect x="30" y="742" width="780" height="203" rx="15" fill="#F1F5F8"/>
+<text x="52" y="786" font-size="20" font-weight="700" fill="#102F47" text-anchor="start">Return the connection to the pool after the query</text>
+<rect x="52" y="818" width="209" height="96" rx="12" fill="#102F47"/>
+<text x="156" y="876" font-size="20" font-weight="700" fill="white" text-anchor="middle">pgx.Conn</text>
+<text x="360.0" y="866" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Holds config</text>
+<path d="M271 880 L449 880" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M449 880 l-9 -7 m9 7 l-9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="461" y="805" width="328" height="121" rx="12" fill="#FFF0E8"/>
+<text x="482" y="846" font-size="20" font-weight="700" fill="#AA4126" text-anchor="start">Retained config</text>
+<rect x="477" y="865" width="296" height="45" rx="7" fill="white"/>
+<text x="625.0" y="895" font-size="18" font-weight="700" fill="#AA4126" text-anchor="middle">Password still set</text>
+<rect x="30" y="982" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="1025" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">The pooled connection still holds the password</text>
+<text x="54" y="1063" font-size="18" font-weight="400" fill="#CCDFEB" text-anchor="start">Arrows trace fields and references. Copying a config need not duplicate the password bytes.</text>
+</g></svg>

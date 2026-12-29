@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1090" viewBox="0 0 840 1090" role="img"><title>When can the old key be disabled?</title><g font-family="Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1090" rx="0" fill="#FFFFFF"/>
+<text x="32" y="43" font-size="18" font-weight="700" fill="#006C61" text-anchor="start">Credential security   /   Rotating long-lived keys</text>
+<text x="808" y="43" font-size="19" font-weight="700" fill="#415D70" text-anchor="end">05   /   12</text>
+<text x="30" y="106" font-size="34" font-weight="700" fill="#102F47" text-anchor="start">When can the old key be disabled?</text>
+<text x="32" y="155" font-size="20" font-weight="400" fill="#415D70" text-anchor="start">The provider accepts two keys at once. A and B each denote a complete key pair.</text>
+<rect x="30" y="227" width="177" height="100" rx="12" fill="#EAF2FB"/>
+<text x="118.5" y="267" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Vault</text>
+<text x="118.5" y="302" font-size="18" font-weight="400" fill="#102F47" text-anchor="middle">Fixed path</text>
+<rect x="341" y="227" width="190" height="100" rx="12" fill="#E7F6F1"/>
+<text x="436.0" y="267" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">Order service</text>
+<text x="436.0" y="302" font-size="18" font-weight="400" fill="#102F47" text-anchor="middle">Key in memory</text>
+<rect x="655" y="227" width="155" height="100" rx="12" fill="#EAF2FB"/>
+<text x="732.5" y="267" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">Archive API</text>
+<text x="732.5" y="302" font-size="18" font-weight="400" fill="#102F47" text-anchor="middle">Check identity</text>
+<path d="M334 243 L214 243" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214 243 l9 -7 m-9 7 l9 7" fill="none" stroke="#225985" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="274" y="224" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Poll version</text>
+<path d="M214 312 L334 312" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M334 312 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="274" y="346" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">Fetch on change</text>
+<path d="M539 277 L647 277" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M647 277 l-9 -7 m9 7 l-9 7" fill="none" stroke="#006C61" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="593" y="256" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">HTTPS</text>
+<text x="593" y="307" font-size="18" font-weight="700" fill="#006C61" text-anchor="middle">Authenticate</text>
+<text x="30" y="403" font-size="20" font-weight="400" fill="#415D70" text-anchor="start">Fetch at startup. Poll for changes, validate the new pair and swap it in atomically.</text>
+<path d="M30 442 H810" fill="none" stroke="#D0DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="493" font-size="25" font-weight="700" fill="#102F47" text-anchor="start">Scheduled overlap</text>
+<text x="808" y="492" font-size="18" font-weight="400" fill="#415D70" text-anchor="end">Two instances switch at different times</text>
+<rect x="249" y="552" width="409" height="314" rx="0" fill="#F2F4F7"/>
+<text x="249" y="543" font-size="18" font-weight="700" fill="#102F47" text-anchor="middle">Issue B</text>
+<path d="M249 553V865" stroke="#415D70" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="360" y="543" font-size="18" font-weight="700" fill="#225985" text-anchor="middle">Publish B</text>
+<path d="M360 553V865" stroke="#225985" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="658" y="543" font-size="18" font-weight="700" fill="#102F47" text-anchor="middle">Disable A</text>
+<path d="M658 553V865" stroke="#415D70" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="30" y="608" font-size="18" font-weight="700" fill="#102F47" text-anchor="start">Valid keys</text>
+<rect x="167" y="576" width="79" height="49" rx="6" fill="#EAF2FB"/>
+<text x="206.5" y="609" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">A only</text>
+<rect x="252" y="576" width="403" height="49" rx="6" fill="#FFE5BB"/>
+<text x="484.5" y="609" font-size="20" font-weight="700" fill="#894100" text-anchor="middle">Both A and B</text>
+<rect x="661" y="576" width="141" height="49" rx="6" fill="#E7F6F1"/>
+<text x="731.5" y="609" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">B only</text>
+<text x="30" y="702" font-size="18" font-weight="700" fill="#102F47" text-anchor="start">Instance 1</text>
+<rect x="167" y="670" width="229" height="49" rx="6" fill="#EAF2FB"/>
+<text x="281.5" y="703" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">A</text>
+<rect x="400" y="670" width="402" height="49" rx="6" fill="#E7F6F1"/>
+<text x="601.0" y="703" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">B</text>
+<circle cx="398" cy="694" r="6" fill="#102F47" stroke="white" stroke-width="2"/>
+<text x="30" y="796" font-size="18" font-weight="700" fill="#102F47" text-anchor="start">Instance 2</text>
+<rect x="167" y="764" width="385" height="49" rx="6" fill="#EAF2FB"/>
+<text x="359.5" y="797" font-size="20" font-weight="700" fill="#225985" text-anchor="middle">A</text>
+<rect x="556" y="764" width="246" height="49" rx="6" fill="#E7F6F1"/>
+<text x="679.0" y="797" font-size="20" font-weight="700" fill="#006C61" text-anchor="middle">B</text>
+<circle cx="554" cy="788" r="6" fill="#102F47" stroke="white" stroke-width="2"/>
+<path d="M167 860 L805 860" fill="none" stroke="#415D70" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 860 l-9 -7 m9 7 l-9 7" fill="none" stroke="#415D70" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="868" font-size="18" font-weight="700" fill="#415D70" text-anchor="start">Time</text>
+<text x="420" y="912" font-size="20" font-weight="400" fill="#102F47" text-anchor="middle">The overlap starts at issuance. Instances can switch only after B reaches Vault.</text>
+<rect x="30" y="948" width="780" height="108" rx="12" fill="#102F47"/>
+<text x="54" y="991" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Disable A after all instances switch and old requests finish</text>
+<text x="54" y="1029" font-size="18" font-weight="400" fill="#CCDFEB" text-anchor="start">Alert and retry on refresh failure. If A leaks, disable it immediately and never roll back to A.</text>
+</g></svg>
