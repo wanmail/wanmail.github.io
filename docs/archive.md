@@ -7,6 +7,14 @@ permalink: /archive/
 
 Browse technical articles by publication date. English editions appear first, with Chinese originals alongside them.
 
+### Designing a SIEM and a SOC for AI Agents
+
+2026-12-29 · If every agent goes offline for half an hour, who receives the next alert? This design uses Vector and ClickHouse to keep detection running, while incident management handles grouping, throttling and escalation to on-call staff.
+
+[English](/posts/ai-security-operations-en/)
+
+---
+
 ### Bringing Runtime Security into DevSecOps
 
 2026-12-28 · Code review can confirm that a service no longer updates orders. Can its database account still write to them? Design access controls, workload protections and alerts during development, then test and deploy them with the service.
