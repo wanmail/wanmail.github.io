@@ -11,7 +11,7 @@ Browse technical articles by publication date. English editions appear first, wi
 
 2026-12-29 · If every agent goes offline for half an hour, who receives the next alert? This design uses Vector and ClickHouse to keep detection running, while incident management handles grouping, throttling and escalation to on-call staff.
 
-[English](/posts/ai-security-operations-en/)
+[English](/posts/ai-security-operations-en/) · [中文原文](/posts/ai-security-operations/)
 
 ---
 

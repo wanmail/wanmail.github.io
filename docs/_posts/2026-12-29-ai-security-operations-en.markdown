@@ -32,7 +32,7 @@ Three flows help organize the design.
 
 - **The data pipeline** connects evidence at the source to queries, cases and response actions.
 - **The agent workflow** uses samples to improve parsing and detection rules, then uses incident evidence to guide the response.
-- **Feedback** shows whether the cluster is worth its cost, whether responses worked and which attacks escaped detection.
+- **Feedback** tracks platform costs, reports on attack trends and response outcomes, and uses independent exercises to find missed detections.
 
 ![Figure 1. Architecture overview. Agents propose changes from samples. Vector, ClickHouse and the scheduler run published rules. Incident management routes grouped alerts to a response agent or on-call staff, and three feedback agents send improvements for review.](/assets/ai-security-operations-en/01.png)
 
@@ -327,9 +327,9 @@ Require acknowledgment after sending a page. Retry and escalate to the next resp
 
 ## 5. Feedback on operations and agent performance
 
-Platform teams have traditionally monitored clusters and bills, analysts reviewed past cases, and security teams ran periodic exercises. Three agents can track those questions continuously, with each feeding a different part of the workflow.
+Platform teams monitor cluster health and spending. Security analysts summarize recent attacks, write reports and review incidents. Security testers run periodic exercises. The monitoring agent, the SOC Analysis Agent and the Red Agent can take on these respective responsibilities.
 
-![Figure 5. Monitoring informs data governance, case outcomes inform detection and response, and independent Red Agent exercises test the whole operation.](/assets/ai-security-operations-en/05.png)
+![Figure 5. The monitoring agent tracks cost and health. The SOC Analysis Agent reports on attacks and recommends improvements. The Red Agent tests coverage independently.](/assets/ai-security-operations-en/05.png)
 
 ### The monitoring agent tracks cluster health and spending
 
@@ -339,14 +339,32 @@ A burst of quarantined records points to parsing. If quarantine volume is stable
 
 Suppose the monitoring agent recommends incremental aggregates to replace repeated full scans. Compare resource use, alert results and detection latency on identical inputs. A change that saves compute but takes half an hour to find a five-minute scan fails the test.
 
-### The situational awareness agent learns from good and bad cases
+### The SOC Analysis Agent reports on recent attacks and response outcomes
 
-Review cases weekly by outcome. Identify successes worth reproducing and failures requiring changes. Extract the evidence, rationale and consequences of each decision.
+The response agent investigates INC-42. The SOC Analysis Agent puts it in the context of the past week. Which other systems saw similar scans? Which techniques became more common? What risks remain after the team intervened?
+
+On a schedule, the agent queries alerts, grouped incidents and response records. It uses asset ownership and application logs to summarize recent activity by source, technique, target and verified impact. Each report states the reporting period, data coverage and open questions. Key findings link back to incident IDs or queries.
+
+| Report | Audience | What it covers |
+| --- | --- | --- |
+| Daily | Incoming and outgoing shifts | High-severity incidents in the past 24 hours, affected assets, open tasks and owners |
+| Weekly | Security operations team | Changes in techniques and targets since last week, noisy rules and missed response deadlines |
+| Monthly | Security and business leaders | Repeatedly affected services, confirmed losses, response time trends and results of last month’s corrective work |
+
+**A weekly report on scanning activity might read as follows.** The figures are illustrative and assume consistent log coverage and incident grouping across both weeks.
+
+> Over the past seven days, suspected scanning incidents on the notification portal rose from eight to twelve. Incidents involving a decoy form submission rose from three to seven. Incidents without a decoy submission held steady at five. The increase was confined to the first group.
+>
+> INC-42 was one of those incidents. Session B accessed 12 features, encountered seven denials and submitted a decoy form. After an additional verification challenge, further requests from B were denied. Session A continued to preview notifications from the same egress IP. A separate request in the live workflow still awaits approval. The business owner needs to confirm its final status.
+
+The weekly report counts distinct incident IDs. An incident that triggers several rules counts once. The report flags changes in log coverage or detection rules. Where necessary, the agent replays both weeks against the same rules before drawing conclusions about changes in attack activity.
+
+**Case reviews should improve the next investigation.** The SOC Analysis Agent selects successes worth repeating and failures worth correcting, then checks the evidence, reasoning and consequences of each decision.
 
 - **A successful response.** B was restricted, A stayed online and a business owner took responsibility for the pending request. Add checks for other users sharing the IP and for unfinished workflows to the response agent’s checklist.
 - **An incorrect finding.** An agent reported a configuration change after seeing HTTP 200. The request was still awaiting approval. Add state definitions, instructions for querying approvals and a counterexample to the agent’s context. Replay similar cases to see whether it distinguishes acceptance, approval and activation.
 
-When multiple applications show the same error, revise shared field definitions and rule templates. Editing only the final report leaves the next agent exposed to the same mistake.
+When the same mistake recurs across applications, the SOC Analysis Agent sends examples to the data governance and detection agents and recommends changes to shared field definitions and rule templates. The next report checks whether the changes shipped, whether errors declined and whether the revised rules missed any attacks.
 
 ### The Red Agent tests what never raised an alert
 
