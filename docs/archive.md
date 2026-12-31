@@ -31,6 +31,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### Are OAuth Tokens Safe?
+
+2026-12-29 · How long can someone keep using stolen credentials from a coding agent? Compare how Gemini CLI, Codex CLI and Claude Code handle refresh token rotation, device binding and session revocation.
+
+[English](/posts/oauth-cli-sandbox-en/) · [中文原文](/posts/oauth-cli-sandbox/)
+
+---
+
 ### Bringing Runtime Security into DevSecOps
 
 2026-12-28 · Code review can confirm that a service no longer updates orders. Can its database account still write to them? Design access controls, workload protections and alerts during development, then test and deploy them with the service.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>Can a stolen token work on another device?</title><desc>AT means access token. RT means refresh token. DPoP requires a signed proof.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1120" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">OAuth security   /   Agents, CLIs and MCP</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">05   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">Can a stolen token work on another device?</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">AT means access token. RT means refresh token. DPoP requires a signed proof.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="202" width="780" height="50" fill="#EAF2F8" rx="9"/>
+<text x="49" y="236" font-size="25" text-anchor="start" fill="#1F608F" font-weight="700">Gemini CLI</text>
+<text x="305" y="235" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   Google sign-in</text>
+<text x="790" y="235" font-size="22" text-anchor="end" fill="#1F608F" font-weight="700">Reusable RT</text>
+<text x="49" y="287" font-size="22" text-anchor="start" fill="#12334B" font-weight="400">Plaintext file by default. No DPoP proof seen in the refresh code.</text>
+<text x="49" y="324" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">The library keeps the RT until expiry, revocation or a policy limit.</text>
+<rect x="30" y="356" width="780" height="50" fill="#E4F5F0" rx="9"/>
+<text x="49" y="390" font-size="25" text-anchor="start" fill="#006F60" font-weight="700">Codex CLI</text>
+<text x="305" y="389" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   ChatGPT sign-in</text>
+<text x="790" y="389" font-size="22" text-anchor="end" fill="#006F60" font-weight="700">Single-use RT</text>
+<text x="49" y="441" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">File-based logins can migrate to another machine.</text>
+<text x="49" y="478" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">The CLI recognizes a reuse error and prompts for a new sign-in.</text>
+<rect x="30" y="510" width="780" height="50" fill="#E4F5F0" rx="9"/>
+<text x="49" y="544" font-size="25" text-anchor="start" fill="#006F60" font-weight="700">Claude Code</text>
+<text x="305" y="543" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   Subscription · /login</text>
+<text x="790" y="543" font-size="21" text-anchor="end" fill="#006F60" font-weight="700">Single-use RT</text>
+<text x="49" y="595" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">Local processes share a refresh lock. Device binding is undocumented.</text>
+<text x="49" y="632" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">A rejected RT clears local credentials. Rejection alone cannot prove reuse.</text>
+<rect x="30" y="664" width="780" height="50" fill="#EAF2F8" rx="9"/>
+<text x="49" y="698" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">AWS CLI</text>
+<text x="305" y="697" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   aws login</text>
+<text x="790" y="697" font-size="22" text-anchor="end" fill="#1F608F" font-weight="700">DPoP key binding</text>
+<text x="49" y="749" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">Refresh requires a signature. The cache holds both the key and the RT.</text>
+<text x="49" y="786" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">Copying the entire cache may let another device sign requests.</text>
+<rect x="30" y="818" width="780" height="50" fill="#E4F5F0" rx="9"/>
+<text x="49" y="852" font-size="25" text-anchor="start" fill="#006F60" font-weight="700">AWS MCP Server</text>
+<text x="305" y="851" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   Interactive OAuth</text>
+<text x="790" y="851" font-size="22" text-anchor="end" fill="#006F60" font-weight="700">Revocation on reuse</text>
+<text x="49" y="903" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">Bearer AT. The single-use RT lasts up to 12 hours.</text>
+<text x="49" y="940" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">On reuse, the server invalidates every token in that session.</text>
+<rect x="30" y="981" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1024" font-size="22" text-anchor="start" fill="#fff" font-weight="700">A local sign-out alone cannot confirm server-side revocation.</text>
+<text x="54" y="1063" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">Check whether the API accepts the AT and whether the RT can still renew it.</text>
+</g></svg>

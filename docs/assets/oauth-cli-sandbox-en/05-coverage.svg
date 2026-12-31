@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1090" viewBox="0 0 840 1090" role="img"><title>Does yesterday’s sandbox cover today’s tests?</title><desc>The terminal uses PMG with an npm policy. The IDE runs tests independently.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1090" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">Process sandboxing   /   Running tests</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">08   /   10</text>
+<text x="30" y="107" font-size="33" text-anchor="start" fill="#12334B" font-weight="700">Does yesterday’s sandbox cover today’s tests?</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">The terminal uses PMG with an npm policy. The IDE runs tests independently.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="31" y="214" width="325" height="86" fill="#EAF2F8" rx="12"/>
+<text x="193.5" y="252.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Yesterday   ·   npm ci</text>
+<text x="193.5" y="281.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Install through PMG</text>
+<path d="M 362 265 L 511 265" stroke="#1F608F" fill="none" stroke-width="3" />
+<path d="M 500 258 L 511 265 L 500 272" stroke="#1F608F" fill="none" stroke-width="3"/>
+<text x="436.5" y="252" font-size="20" text-anchor="middle" fill="#1F608F" font-weight="700">Writes</text>
+<rect x="518" y="214" width="291" height="86" fill="#12334B" rx="12"/>
+<text x="663.5" y="252.0" font-size="23" text-anchor="middle" fill="#fff" font-weight="700">node_modules</text>
+<text x="663.5" y="281.0" font-size="19" text-anchor="middle" fill="#fff" font-weight="400">Dependency on disk</text>
+<text x="420" y="353" font-size="22" text-anchor="middle" fill="#12334B" font-weight="700">The installer has exited. Check the permissions of the next process.</text>
+<path d="M 32 389 L 808 389" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="423" width="365" height="490" fill="#F2FAF7" rx="14" stroke="#006F60" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="445" y="423" width="365" height="490" fill="#FEF7F2" rx="14" stroke="#B8431A" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="212" y="469" font-size="24" text-anchor="middle" fill="#006F60" font-weight="700">Today   ·   Terminal</text>
+<rect x="63" y="501" width="298" height="68" fill="#fff" rx="12"/>
+<text x="212.0" y="543.0" font-size="23" text-anchor="middle" fill="#12334B" font-weight="700">npm test</text>
+<path d="M 212 574 L 212 621" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 205 610 L 212 621 L 219 610" stroke="#006F60" fill="none" stroke-width="3"/>
+<rect x="63" y="629" width="298" height="74" fill="#E4F5F0" rx="12"/>
+<text x="212.0" y="674.0" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">New PMG sandbox</text>
+<path d="M 212 708 L 212 755" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 205 744 L 212 755 L 219 744" stroke="#006F60" fill="none" stroke-width="3"/>
+<rect x="63" y="763" width="298" height="68" fill="#fff" rx="12"/>
+<text x="212.0" y="805.0" font-size="23" text-anchor="middle" fill="#12334B" font-weight="700">Load dependency</text>
+<text x="212" y="877" font-size="22" text-anchor="middle" fill="#006F60" font-weight="700">Current policy applies</text>
+<text x="627" y="469" font-size="24" text-anchor="middle" fill="#B8431A" font-weight="700">Today   ·   IDE</text>
+<rect x="478" y="501" width="298" height="68" fill="#fff" rx="12"/>
+<text x="627.0" y="543.0" font-size="23" text-anchor="middle" fill="#12334B" font-weight="700">Run tests</text>
+<path d="M 627 574 L 627 621" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 620 610 L 627 621 L 634 610" stroke="#B8431A" fill="none" stroke-width="3"/>
+<rect x="478" y="629" width="298" height="74" fill="#FDF0E8" rx="12"/>
+<text x="627.0" y="674.0" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">IDE starts Node.js</text>
+<path d="M 627 708 L 627 755" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 620 744 L 627 755 L 634 744" stroke="#B8431A" fill="none" stroke-width="3"/>
+<rect x="478" y="763" width="298" height="68" fill="#fff" rx="12"/>
+<text x="627.0" y="805.0" font-size="23" text-anchor="middle" fill="#12334B" font-weight="700">Load dependency</text>
+<text x="627" y="877" font-size="22" text-anchor="middle" fill="#B8431A" font-weight="700">Outside PMG</text>
+<rect x="30" y="951" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="994" font-size="24" text-anchor="start" fill="#fff" font-weight="700">PMG can skip the sandbox for some commands.</text>
+<text x="54" y="1033" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">Enable sandbox.enforce_always to cover skipped commands like npm rebuild.</text>
+</g></svg>

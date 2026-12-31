@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1160" viewBox="0 0 840 1160" role="img"><title>One Mac, different permissions for each task</title><desc>Keep production access separate. Give each project task only what it needs.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1160" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">Process sandboxing   /   Least privilege</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">09   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">One Mac, different permissions for each task</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">Keep production access separate. Give each project task only what it needs.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="215" width="780" height="55" fill="#E4F5F0" rx="8"/>
+<text x="48" y="251" font-size="22" text-anchor="start" fill="#006F60" font-weight="700">01   Personal terminal</text>
+<text x="790" y="251" font-size="19" text-anchor="end" fill="#006F60" font-weight="400">Separate approval for production</text>
+<rect x="30" y="310" width="209" height="86" fill="#E4F5F0" rx="12"/>
+<text x="134.5" y="348.0" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Developer</text>
+<text x="134.5" y="377.0" font-size="21" text-anchor="middle" fill="#48647A" font-weight="400">Confirms scope</text>
+<rect x="315" y="310" width="210" height="86" fill="#E4F5F0" rx="12"/>
+<text x="420.0" y="348.0" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">Credential service</text>
+<text x="420.0" y="377.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Checks consent</text>
+<rect x="601" y="310" width="209" height="86" fill="#E4F5F0" rx="12"/>
+<text x="705.5" y="348.0" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Ticket system</text>
+<text x="705.5" y="377.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Returns results</text>
+<path d="M 246 354 L 308 354" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 297 347 L 308 354 L 297 361" stroke="#006F60" fill="none" stroke-width="3"/>
+<path d="M 532 354 L 594 354" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 583 347 L 594 354 L 583 361" stroke="#006F60" fill="none" stroke-width="3"/>
+<path d="M 30 457 L 810 457" stroke="#B8431A" fill="none" stroke-width="3" stroke-dasharray="7 6" />
+<rect x="207" y="433" width="426" height="47" fill="#fff" rx="12"/>
+<text x="420" y="465" font-size="18" text-anchor="middle" fill="#B8431A" font-weight="700">Projects cannot use the personal login</text>
+<rect x="30" y="511" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="547" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">02   Project terminal and IDE</text>
+<text x="790" y="547" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">Use a managed launcher for both</text>
+<rect x="30" y="614" width="283" height="96" fill="#EAF2F8" rx="12"/>
+<text x="171.5" y="657.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Install packages</text>
+<text x="171.5" y="686.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">npm ci / pip install</text>
+<rect x="526" y="614" width="284" height="96" fill="#E4F5F0" rx="12"/>
+<text x="668.0" y="657.0" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Artifact registry</text>
+<text x="668.0" y="686.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Proxy authenticates</text>
+<path d="M 321 670 L 518 670" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 507 663 L 518 670 L 507 677" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="419.5" y="657" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">Read only</text>
+<rect x="30" y="746" width="283" height="96" fill="#EAF2F8" rx="12"/>
+<text x="171.5" y="789.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Build and test</text>
+<text x="171.5" y="818.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">make / pytest</text>
+<rect x="526" y="746" width="284" height="96" fill="#FDF0E8" rx="12"/>
+<text x="668.0" y="789.0" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">External network</text>
+<text x="668.0" y="818.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Offline by default</text>
+<path d="M 321 802 L 512 802" stroke="#B8431A" fill="none" stroke-width="3" stroke-dasharray="7 6" />
+<path d="M 512 789 L 512 815" stroke="#B8431A" fill="none" stroke-width="5" />
+<text x="420" y="789" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Block</text>
+<rect x="30" y="878" width="283" height="96" fill="#EAF2F8" rx="12"/>
+<text x="171.5" y="921.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Integration tests</text>
+<text x="171.5" y="950.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Test identity</text>
+<rect x="526" y="878" width="284" height="96" fill="#E4F5F0" rx="12"/>
+<text x="668.0" y="921.0" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Test service</text>
+<text x="668.0" y="950.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Test data only</text>
+<path d="M 321 934 L 518 934" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 507 927 L 518 934 L 507 941" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="419.5" y="921" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">As needed</text>
+<rect x="30" y="1021" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1064" font-size="24" text-anchor="start" fill="#fff" font-weight="700">Keep production access outside the project process tree.</text>
+<text x="54" y="1103" font-size="18" text-anchor="start" fill="#DBE8F1" font-weight="400">Repeat the test in the IDE and verify that the dependency cannot read production data.</text>
+</g></svg>

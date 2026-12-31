@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>复制缓存后，换台机器还能读工单吗？</title><desc>假设访问令牌有效，工单 API 校验绑定关系，攻击者无法操作原机。</desc><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1120" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">OAuth 令牌保护   /   DPoP 与设备绑定</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">04   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">复制缓存后，换台机器还能读工单吗？</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">假设访问令牌有效，工单 API 校验绑定关系，攻击者无法操作原机。</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="214" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="250" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">A   普通 Bearer 访问令牌</text>
+<text x="790" y="250" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">无额外密钥要求</text>
+<rect x="31" y="300" width="243" height="101" fill="#EAF2F8" rx="12"/>
+<text x="152.5" y="345.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">外部主机</text>
+<text x="152.5" y="374.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">只复制到访问令牌</text>
+<rect x="554" y="300" width="255" height="101" fill="#FDF0E8" rx="12"/>
+<text x="681.5" y="345.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">工单 API · 允许读取</text>
+<text x="681.5" y="374.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">令牌有效且有读取权限</text>
+<path d="M 283 364 L 544 364" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 533 357 L 544 364 L 533 371" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="413.5" y="351" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">提交令牌</text>
+<rect x="30" y="456" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="492" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">B   DPoP 访问令牌 + 可导出的私钥</text>
+<text x="790" y="492" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">私钥与令牌一起被复制</text>
+<rect x="31" y="542" width="243" height="101" fill="#EAF2F8" rx="12"/>
+<text x="152.5" y="587.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">外部主机</text>
+<text x="152.5" y="616.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">复制到令牌和私钥</text>
+<rect x="554" y="542" width="255" height="101" fill="#FDF0E8" rx="12"/>
+<text x="681.5" y="587.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">工单 API · 允许读取</text>
+<text x="681.5" y="616.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">能用同一私钥生成证明</text>
+<path d="M 283 606 L 544 606" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 533 599 L 544 606 L 533 613" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="413.5" y="593" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">令牌 + 新签名证明</text>
+<rect x="30" y="698" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="734" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">C   DPoP 访问令牌 + 不可导出的私钥</text>
+<text x="790" y="734" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">例如 TPM 中的密钥</text>
+<rect x="31" y="784" width="243" height="101" fill="#EAF2F8" rx="12"/>
+<text x="152.5" y="829.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">外部主机</text>
+<text x="152.5" y="858.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">只复制到访问令牌</text>
+<rect x="554" y="784" width="255" height="101" fill="#E4F5F0" rx="12"/>
+<text x="681.5" y="829.5" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">工单 API · 拒绝读取</text>
+<text x="681.5" y="858.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">无法证明持有绑定密钥</text>
+<path d="M 283 848 L 544 848" stroke="#006F60" fill="none" stroke-width="3" stroke-dasharray="7 6" />
+<path d="M 533 841 L 544 848 L 533 855" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="413.5" y="835" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">缺少签名证明</text>
+<rect x="30" y="981" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1024" font-size="24" text-anchor="start" fill="#fff" font-weight="700">DPoP 绑定公钥。拿到私钥，换一台机器也能签名。</text>
+<text x="54" y="1063" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">不可导出的私钥能限制异机使用。原机仍需限制哪些进程可以调用签名。</text>
+</g></svg>

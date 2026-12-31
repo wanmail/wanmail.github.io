@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>令牌离开原机，还能继续用吗？</title><desc>AT 为访问令牌，RT 为刷新令牌。DPoP 要求用绑定的私钥签名。</desc><g font-family="Hiragino Sans GB,Arial,sans-serif">
+<rect x="0" y="0" width="840" height="1120" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">OAuth 令牌保护   /   Agent、CLI 与 MCP</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">05   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">令牌离开原机，还能继续用吗？</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">AT 为访问令牌，RT 为刷新令牌。DPoP 要求用绑定的私钥签名。</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="202" width="780" height="50" fill="#EAF2F8" rx="9"/>
+<text x="49" y="236" font-size="25" text-anchor="start" fill="#1F608F" font-weight="700">Gemini CLI</text>
+<text x="305" y="235" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   Google 登录</text>
+<text x="790" y="235" font-size="22" text-anchor="end" fill="#1F608F" font-weight="700">RT 可重复使用</text>
+<text x="49" y="287" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">默认保存为明文文件，刷新请求未见 DPoP 证明。</text>
+<text x="49" y="324" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">认证库沿用原 RT，直到过期、撤销或其他限制生效。</text>
+<rect x="30" y="356" width="780" height="50" fill="#E4F5F0" rx="9"/>
+<text x="49" y="390" font-size="25" text-anchor="start" fill="#006F60" font-weight="700">Codex CLI</text>
+<text x="305" y="389" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   ChatGPT 登录</text>
+<text x="790" y="389" font-size="22" text-anchor="end" fill="#006F60" font-weight="700">RT 只能用一次</text>
+<text x="49" y="441" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">文件模式支持把登录缓存迁移到另一台机器。</text>
+<text x="49" y="478" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">服务端返回重用错误时，CLI 能识别并提示重新登录。</text>
+<rect x="30" y="510" width="780" height="50" fill="#E4F5F0" rx="9"/>
+<text x="49" y="544" font-size="25" text-anchor="start" fill="#006F60" font-weight="700">Claude Code</text>
+<text x="305" y="543" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   订阅账号 · /login</text>
+<text x="790" y="543" font-size="22" text-anchor="end" fill="#006F60" font-weight="700">RT 只能用一次</text>
+<text x="49" y="595" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">同机进程共用刷新锁，官方未说明是否强制绑定设备。</text>
+<text x="49" y="632" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">RT 被拒后清除本地凭据。仅凭此现象无法判断是否重用。</text>
+<rect x="30" y="664" width="780" height="50" fill="#EAF2F8" rx="9"/>
+<text x="49" y="698" font-size="25" text-anchor="start" fill="#1F608F" font-weight="700">AWS CLI</text>
+<text x="305" y="697" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   aws login</text>
+<text x="790" y="697" font-size="22" text-anchor="end" fill="#1F608F" font-weight="700">DPoP 密钥绑定</text>
+<text x="49" y="749" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">刷新须用私钥签名，私钥和 RT 存在同一份缓存。</text>
+<text x="49" y="786" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">整份缓存被复制后，另一台机器也可能生成签名。</text>
+<rect x="30" y="818" width="780" height="50" fill="#E4F5F0" rx="9"/>
+<text x="49" y="852" font-size="25" text-anchor="start" fill="#006F60" font-weight="700">AWS MCP Server</text>
+<text x="305" y="851" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">/   交互式 OAuth</text>
+<text x="790" y="851" font-size="22" text-anchor="end" fill="#006F60" font-weight="700">重用即撤销</text>
+<text x="49" y="903" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">AT 为 Bearer，RT 最长有效 12 小时，只能用一次。</text>
+<text x="49" y="940" font-size="23" text-anchor="start" fill="#12334B" font-weight="400">检测到 RT 重用后，服务端让该会话全部令牌失效。</text>
+<rect x="30" y="981" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1024" font-size="24" text-anchor="start" fill="#fff" font-weight="700">重用报错、清除本地凭据、撤销会话，效果不同</text>
+<text x="54" y="1063" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">还要核查旧访问令牌是否有效，以及刷新令牌能否继续换取新令牌。</text>
+</g></svg>

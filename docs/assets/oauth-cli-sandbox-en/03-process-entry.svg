@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1150" viewBox="0 0 840 1150" role="img"><title>Which processes can read the same cache?</title><desc>The sandbox blocks the cache. A normal shell and a fake app can read the file.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1150" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">Endpoint security   /   Social engineering</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">10   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">Which processes can read the same cache?</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">The sandbox blocks the cache. A normal shell and a fake app can read the file.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="218" width="780" height="55" fill="#E4F5F0" rx="8"/>
+<text x="48" y="254" font-size="22" text-anchor="start" fill="#006F60" font-weight="700">A   Compromised dependency</text>
+<text x="790" y="254" font-size="19" text-anchor="end" fill="#006F60" font-weight="400">Project processes inherit the policy</text>
+<rect x="32" y="305" width="535" height="164" fill="#F3FAF8" rx="14" stroke="#006F60" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="53" y="343" font-size="21" text-anchor="start" fill="#006F60" font-weight="700">Project sandbox</text>
+<rect x="54" y="365" width="195" height="73" fill="#fff" rx="12"/>
+<text x="151.5" y="409.5" font-size="23" text-anchor="middle" fill="#12334B" font-weight="700">npm install</text>
+<path d="M 258 401 L 320 401" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 309 394 L 320 401 L 309 408" stroke="#006F60" fill="none" stroke-width="3"/>
+<rect x="330" y="365" width="210" height="73" fill="#E4F5F0" rx="12"/>
+<text x="435.0" y="409.5" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Install script</text>
+<path d="M 546 401 L 614 401" stroke="#B8431A" fill="none" stroke-width="3" stroke-dasharray="7 6" />
+<path d="M 614 386 L 614 416" stroke="#B8431A" fill="none" stroke-width="5" />
+<text x="590" y="343" font-size="19" text-anchor="middle" fill="#B8431A" font-weight="700">Block</text>
+<rect x="629" y="345" width="181" height="110" fill="#EAF2F8" rx="12"/>
+<text x="719.5" y="395.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Token cache</text>
+<text x="719.5" y="424.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Read denied</text>
+<rect x="30" y="514" width="780" height="55" fill="#FDF0E8" rx="8"/>
+<text x="48" y="550" font-size="22" text-anchor="start" fill="#B8431A" font-weight="700">B   Social engineering</text>
+<text x="790" y="550" font-size="19" text-anchor="end" fill="#B8431A" font-weight="400">New process outside the sandbox</text>
+<rect x="31" y="621" width="234" height="90" fill="#FDF0E8" rx="12"/>
+<text x="148.0" y="661.0" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">Fake app</text>
+<text x="148.0" y="690.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Disk cleaner</text>
+<rect x="31" y="762" width="234" height="90" fill="#FDF0E8" rx="12"/>
+<text x="148.0" y="802.0" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">Repair script</text>
+<text x="148.0" y="831.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Pasted into a shell</text>
+<path d="M 267 666 L 301 666" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 267 807 L 301 807" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 301 666 L 301 807" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 301 736 L 341 736" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 330 729 L 341 736 L 330 743" stroke="#B8431A" fill="none" stroke-width="3"/>
+<rect x="349" y="680" width="195" height="112" fill="#FDF0E8" rx="12"/>
+<text x="446.5" y="731.0" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">Infostealer</text>
+<text x="446.5" y="760.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">User privileges</text>
+<rect x="629" y="680" width="181" height="112" fill="#EAF2F8" rx="12"/>
+<text x="719.5" y="731.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Same cache</text>
+<text x="719.5" y="760.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Read allowed</text>
+<path d="M 551 704 L 620 704" stroke="#1F608F" fill="none" stroke-width="3" />
+<path d="M 609 697 L 620 704 L 609 711" stroke="#1F608F" fill="none" stroke-width="3"/>
+<text x="585" y="688" font-size="19" text-anchor="middle" fill="#1F608F" font-weight="700">Read</text>
+<path d="M 620 769 L 551 769" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 562 776 L 551 769 L 562 762" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="585" y="801" font-size="19" text-anchor="middle" fill="#B8431A" font-weight="700">Token</text>
+<path d="M 446 800 L 446 882" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 439 871 L 446 882 L 453 871" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="463" y="849" font-size="18" text-anchor="start" fill="#B8431A" font-weight="700">The attacker can send the token out</text>
+<rect x="318" y="892" width="256" height="74" fill="#12334B" rx="12"/>
+<text x="446.0" y="937.0" font-size="23" text-anchor="middle" fill="#fff" font-weight="700">External host</text>
+<rect x="30" y="1011" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1054" font-size="24" text-anchor="start" fill="#fff" font-weight="700">A project sandbox protects only the processes it covers.</text>
+<text x="54" y="1093" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">Check launch paths, file access and outbound traffic. Revoke exposed sessions.</text>
+</g></svg>

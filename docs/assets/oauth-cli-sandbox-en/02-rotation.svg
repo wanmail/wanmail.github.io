@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1100" viewBox="0 0 840 1100" role="img"><title>Why does reusing A invalidate B too?</title><desc>RFC 9700 rotation with no retry grace period. A, B and C are refresh tokens.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1100" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">OAuth security   /   Refresh token rotation</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">03   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">Why does reusing A invalidate B too?</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">RFC 9700 rotation with no retry grace period. A, B and C are refresh tokens.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="42" y="212" width="226" height="67" fill="#12334B" rx="12"/>
+<text x="155.0" y="253.5" font-size="23" text-anchor="middle" fill="#fff" font-weight="700">Legitimate client</text>
+<path d="M 155 279 L 155 929" stroke="#B6CAD7" fill="none" stroke-width="2" stroke-dasharray="7 6" />
+<rect x="307" y="212" width="226" height="67" fill="#12334B" rx="12"/>
+<text x="420.0" y="253.5" font-size="23" text-anchor="middle" fill="#fff" font-weight="700">Auth server</text>
+<path d="M 420 279 L 420 929" stroke="#B6CAD7" fill="none" stroke-width="2" stroke-dasharray="7 6" />
+<rect x="572" y="212" width="226" height="67" fill="#12334B" rx="12"/>
+<text x="685.0" y="253.5" font-size="23" text-anchor="middle" fill="#fff" font-weight="700">Attacker</text>
+<path d="M 685 279 L 685 929" stroke="#B6CAD7" fill="none" stroke-width="2" stroke-dasharray="7 6" />
+<path d="M 685 336 L 420 336" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 431 343 L 420 336 L 431 329" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="552.5" y="323" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Refresh with A</text>
+<path d="M 420 391 L 685 391" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 674 384 L 685 391 L 674 398" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="552.5" y="378" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Issue B, retire A</text>
+<rect x="44" y="305" width="218" height="84" fill="#EAF2F8" rx="12"/>
+<text x="153" y="339" font-size="21" text-anchor="middle" fill="#1F608F" font-weight="700">Still holds A</text>
+<text x="153" y="369" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Has yet to refresh</text>
+<rect x="30" y="425" width="780" height="55" fill="#FDF0E8" rx="8"/>
+<text x="48" y="461" font-size="22" text-anchor="start" fill="#B8431A" font-weight="700">1   The client also tries to refresh with A</text>
+<text x="790" y="461" font-size="19" text-anchor="end" fill="#B8431A" font-weight="400">Reuse detected</text>
+<path d="M 155 540 L 420 540" stroke="#1F608F" fill="none" stroke-width="3" />
+<path d="M 409 533 L 420 540 L 409 547" stroke="#1F608F" fill="none" stroke-width="3"/>
+<text x="287.5" y="527" font-size="20" text-anchor="middle" fill="#1F608F" font-weight="700">Submit A again</text>
+<path d="M 420 604 L 155 604" stroke="#B8431A" fill="none" stroke-width="3" stroke-dasharray="7 6" />
+<path d="M 166 611 L 155 604 L 166 597" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="287.5" y="591" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Reject spent A</text>
+<rect x="480" y="512" width="311" height="95" fill="#FDF0E8" rx="12"/>
+<text x="635.5" y="554.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">Server revokes B</text>
+<text x="635.5" y="583.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Neither party can refresh</text>
+<rect x="30" y="646" width="780" height="55" fill="#E4F5F0" rx="8"/>
+<text x="48" y="682" font-size="22" text-anchor="start" fill="#006F60" font-weight="700">2   The client waits</text>
+<text x="790" y="682" font-size="19" text-anchor="end" fill="#006F60" font-weight="400">No reuse detected</text>
+<path d="M 685 763 L 420 763" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 431 770 L 420 763 L 431 756" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="552.5" y="750" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Refresh with B</text>
+<path d="M 420 823 L 685 823" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 674 816 L 685 823 L 674 830" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="552.5" y="810" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">Issue C, retire B</text>
+<rect x="46" y="733" width="217" height="90" fill="#EAF2F8" rx="12"/>
+<text x="154.5" y="773.0" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Still holds A</text>
+<text x="154.5" y="802.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">No request sent</text>
+<rect x="55" y="874" width="730" height="57" fill="#EAF2F8" rx="9"/>
+<text x="420" y="911" font-size="21" text-anchor="middle" fill="#12334B" font-weight="700">The server sees A → B → C. Each refresh token is used only once.</text>
+<rect x="30" y="961" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1004" font-size="24" text-anchor="start" fill="#fff" font-weight="700">Reusing A revokes the attacker’s active refresh token B.</text>
+<text x="54" y="1043" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">Existing access tokens depend on revocation policy and API validation.</text>
+</g></svg>

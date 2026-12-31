@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>Can the attacker read tickets an hour later?</title><desc>The AT has expired. The attacker can refresh it. The API accepts bearer tokens.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1120" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">OAuth security   /   Token exposure</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">01   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">Can the attacker read tickets an hour later?</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">The AT has expired. The attacker can refresh it. The API accepts bearer tokens.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="211" width="780" height="156" fill="#F5F9FC" rx="14" stroke="#B6CAD7" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="51" y="249" font-size="22" text-anchor="start" fill="#12334B" font-weight="700">Developer machine   /   Agent process</text>
+<rect x="47" y="265" width="218" height="83" fill="#FDF0E8" rx="12"/>
+<text x="156.0" y="301.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">Malicious code</text>
+<text x="156.0" y="330.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Copies both tokens</text>
+<rect x="305" y="265" width="220" height="83" fill="#EAF2F8" rx="12"/>
+<text x="415.0" y="301.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Access token</text>
+<text x="415.0" y="330.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">AT</text>
+<rect x="548" y="265" width="242" height="83" fill="#E4F5F0" rx="12"/>
+<text x="669.0" y="301.5" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Refresh token</text>
+<text x="669.0" y="330.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">RT</text>
+<path d="M 160 370 L 160 447" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 153 436 L 160 447 L 167 436" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="178" y="417" font-size="21" text-anchor="start" fill="#B8431A" font-weight="700">Both tokens leak</text>
+<rect x="30" y="455" width="260" height="473" fill="#12334B" rx="12"/>
+<text x="160" y="509" font-size="26" text-anchor="middle" fill="#fff" font-weight="700">External host</text>
+<text x="160" y="546" font-size="19" text-anchor="middle" fill="#DBE8F1" font-weight="400">Attacker has AT and RT</text>
+<path d="M 52 586 L 268 586" stroke="#48647A" fill="none" stroke-width="2" />
+<text x="160" y="693" font-size="21" text-anchor="middle" fill="#fff" font-weight="700">Requests a new AT</text>
+<text x="160" y="753" font-size="21" text-anchor="middle" fill="#fff" font-weight="700">Gets a new AT</text>
+<path d="M 52 796 L 268 796" stroke="#48647A" fill="none" stroke-width="2" />
+<text x="160" y="880" font-size="21" text-anchor="middle" fill="#fff" font-weight="700">Retries the query</text>
+<rect x="566" y="455" width="244" height="119" fill="#EAF2F8" rx="12"/>
+<text x="688.0" y="509.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">Ticket API</text>
+<text x="688.0" y="538.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Expired AT rejected</text>
+<path d="M 298 526 L 554 526" stroke="#1F608F" fill="none" stroke-width="3" />
+<path d="M 543 519 L 554 526 L 543 533" stroke="#1F608F" fill="none" stroke-width="3"/>
+<text x="426.0" y="513" font-size="20" text-anchor="middle" fill="#1F608F" font-weight="700">1   Send expired AT</text>
+<rect x="566" y="623" width="244" height="148" fill="#E4F5F0" rx="12"/>
+<text x="688.0" y="692.0" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">Auth server</text>
+<text x="688.0" y="721.0" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Checks RT and policy</text>
+<path d="M 298 686 L 554 686" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 543 679 L 554 686 L 543 693" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="426.0" y="673" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">2   Submit RT</text>
+<path d="M 554 750 L 298 750" stroke="#006F60" fill="none" stroke-width="3" />
+<path d="M 309 757 L 298 750 L 309 743" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="426.0" y="737" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">3   Issue new AT</text>
+<rect x="566" y="809" width="244" height="119" fill="#FDF0E8" rx="12"/>
+<text x="688.0" y="863.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">Ticket API</text>
+<text x="688.0" y="892.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">New AT accepted</text>
+<path d="M 298 878 L 554 878" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 543 871 L 554 878 L 543 885" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="426.0" y="865" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">4   Present new AT</text>
+<rect x="30" y="981" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1024" font-size="24" text-anchor="start" fill="#fff" font-weight="700">An expired access token may not end access.</text>
+<text x="54" y="1063" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">If the server rejects the refresh in step 2, the attacker cannot get a new AT.</text>
+</g></svg>

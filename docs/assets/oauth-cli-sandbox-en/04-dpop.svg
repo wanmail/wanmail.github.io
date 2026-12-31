@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1120" viewBox="0 0 840 1120" role="img"><title>Will a copied cache work on a second device?</title><desc>The token is valid. The API checks binding. The original host is out of reach.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="840" height="1120" fill="#fff" rx="0"/>
+<text x="32" y="44" font-size="20" text-anchor="start" fill="#006F60" font-weight="700">OAuth security   /   DPoP and device binding</text>
+<text x="808" y="44" font-size="19" text-anchor="end" fill="#48647A" font-weight="700">04   /   10</text>
+<text x="30" y="107" font-size="35" text-anchor="start" fill="#12334B" font-weight="700">Will a copied cache work on a second device?</text>
+<text x="32" y="154" font-size="21" text-anchor="start" fill="#48647A" font-weight="400">The token is valid. The API checks binding. The original host is out of reach.</text>
+<path d="M 32 184 L 808 184" stroke="#B6CAD7" fill="none" stroke-width="2" />
+<rect x="30" y="214" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="250" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">A   Ordinary bearer token</text>
+<text x="790" y="250" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">No additional key needed</text>
+<rect x="31" y="300" width="243" height="101" fill="#EAF2F8" rx="12"/>
+<text x="152.5" y="345.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">External host</text>
+<text x="152.5" y="374.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Token alone</text>
+<rect x="554" y="300" width="255" height="101" fill="#FDF0E8" rx="12"/>
+<text x="681.5" y="345.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">API allows read</text>
+<text x="681.5" y="374.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Valid token and scope</text>
+<path d="M 283 364 L 544 364" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 533 357 L 544 364 L 533 371" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="413.5" y="351" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Send token</text>
+<rect x="30" y="456" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="492" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">B   DPoP with an exportable key</text>
+<text x="790" y="492" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">Both token and key copied</text>
+<rect x="31" y="542" width="243" height="101" fill="#EAF2F8" rx="12"/>
+<text x="152.5" y="587.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">External host</text>
+<text x="152.5" y="616.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Token and private key</text>
+<rect x="554" y="542" width="255" height="101" fill="#FDF0E8" rx="12"/>
+<text x="681.5" y="587.5" font-size="23" text-anchor="middle" fill="#B8431A" font-weight="700">API allows read</text>
+<text x="681.5" y="616.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Valid proof of possession</text>
+<path d="M 283 606 L 544 606" stroke="#B8431A" fill="none" stroke-width="3" />
+<path d="M 533 599 L 544 606 L 533 613" stroke="#B8431A" fill="none" stroke-width="3"/>
+<text x="413.5" y="593" font-size="20" text-anchor="middle" fill="#B8431A" font-weight="700">Token + fresh proof</text>
+<rect x="30" y="698" width="780" height="55" fill="#EAF2F8" rx="8"/>
+<text x="48" y="734" font-size="22" text-anchor="start" fill="#1F608F" font-weight="700">C   DPoP with a non-exportable key</text>
+<text x="790" y="734" font-size="19" text-anchor="end" fill="#1F608F" font-weight="400">For example, a TPM key</text>
+<rect x="31" y="784" width="243" height="101" fill="#EAF2F8" rx="12"/>
+<text x="152.5" y="829.5" font-size="23" text-anchor="middle" fill="#1F608F" font-weight="700">External host</text>
+<text x="152.5" y="858.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">Token alone</text>
+<rect x="554" y="784" width="255" height="101" fill="#E4F5F0" rx="12"/>
+<text x="681.5" y="829.5" font-size="23" text-anchor="middle" fill="#006F60" font-weight="700">API denies read</text>
+<text x="681.5" y="858.5" font-size="19" text-anchor="middle" fill="#48647A" font-weight="400">No proof of possession</text>
+<path d="M 283 848 L 544 848" stroke="#006F60" fill="none" stroke-width="3" stroke-dasharray="7 6" />
+<path d="M 533 841 L 544 848 L 533 855" stroke="#006F60" fill="none" stroke-width="3"/>
+<text x="413.5" y="835" font-size="20" text-anchor="middle" fill="#006F60" font-weight="700">Missing proof</text>
+<rect x="30" y="981" width="780" height="110" fill="#12334B" rx="12"/>
+<text x="54" y="1024" font-size="24" text-anchor="start" fill="#fff" font-weight="700">DPoP binds tokens to keys. A copied key can still sign.</text>
+<text x="54" y="1063" font-size="19" text-anchor="start" fill="#DBE8F1" font-weight="400">A hardware key can limit off-device use. Restrict local access to signing too.</text>
+</g></svg>
