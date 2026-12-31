@@ -15,6 +15,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### From SDL to SVDL in the Age of Vibe Coding
+
+2026-12-30 · Put security requirements in domain designs and tests before a coding agent starts work. Keep assessment, independent verification, and production checks separate. Let CI run the regression suite and the release platform enforce rollout rules.
+
+[English](/posts/sdl-to-svdl-en/) · [中文原文](/posts/sdl-to-svdl/)
+
+---
+
 ### Designing a SIEM and a SOC for AI Agents
 
 2026-12-29 · If every agent goes offline for half an hour, who receives the next alert? This design uses Vector and ClickHouse to keep detection running, while incident management handles grouping, throttling and escalation to on-call staff.
