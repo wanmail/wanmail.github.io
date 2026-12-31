@@ -7,6 +7,14 @@ permalink: /archive/
 
 Browse technical articles by publication date. English editions appear first, with Chinese originals alongside them.
 
+### Why Do Agents and Models Report Different Vulnerabilities in the Same Code?
+
+2026-12-30 · When a finding disappears on a second review, trace each report back to the evidence. Explicit requirements help rule out false positives. Sampling changes that drew no alerts reveals where an old checklist missed new behavior.
+
+[English](/posts/same-code-different-findings-en/) · [中文原文](/posts/same-code-different-findings/)
+
+---
+
 ### Designing a SIEM and a SOC for AI Agents
 
 2026-12-29 · If every agent goes offline for half an hour, who receives the next alert? This design uses Vector and ClickHouse to keep detection running, while incident management handles grouping, throttling and escalation to on-call staff.
