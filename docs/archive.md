@@ -7,6 +7,14 @@ permalink: /archive/
 
 Browse technical articles by publication date. English editions appear first, with Chinese originals alongside them.
 
+### From PKI to Federation: Trust Chains and Identity Exchange
+
+2027-01-01 · How can one Kubernetes service account access AWS and Google Cloud without long-lived keys? Follow the trust decisions and credential exchanges to see which permissions apply and when access ends.
+
+[English](/posts/pki-federation-en/) · [中文原文](/posts/pki-federation/)
+
+---
+
 ### Why Do Agents and Models Report Different Vulnerabilities in the Same Code?
 
 2026-12-30 · When a finding disappears on a second review, trace each report back to the evidence. Explicit requirements help rule out false positives. Sampling changes that drew no alerts reveals where an old checklist missed new behavior.
