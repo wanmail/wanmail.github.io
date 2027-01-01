@@ -7,6 +7,14 @@ permalink: /archive/
 
 Browse technical articles by publication date. English editions appear first, with Chinese originals alongside them.
 
+### Designing an Agent Gateway with IAM
+
+2027-01-01 · A reporting task shows how an agent gateway authenticates callers, checks scope and user delegation, uses upstream credentials and audits MCP and API requests.
+
+[English](/posts/agent-gateway-en/) · [中文原文](/posts/agent-gateway/)
+
+---
+
 ### Using AI Agents to Manage Infrastructure Changes with Terraform
 
 2027-01-01 · An agent traces live resources back to Terraform, writes a focused change and reviews the production plan against staging results. A human approves the run, the platform applies it, and the agent checks whether the service improved.
@@ -28,6 +36,14 @@ Browse technical articles by publication date. English editions appear first, wi
 2027-01-01 · How can one Kubernetes service account access AWS and Google Cloud without long-lived keys? Follow the trust decisions and credential exchanges to see which permissions apply and when access ends.
 
 [English](/posts/pki-federation-en/) · [中文原文](/posts/pki-federation/)
+
+---
+
+### Choosing and Using an Agent Sandbox Platform
+
+2026-12-31 · Choose isolation by task, compare warm pools and microVM snapshots, and test networking, storage and workload identity with an order investigation.
+
+[English](/posts/agent-sandbox-en/) · [中文原文](/posts/agent-sandbox/)
 
 ---
 
