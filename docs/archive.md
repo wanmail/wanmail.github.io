@@ -47,6 +47,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### Securing Workforce Access and the Management Plane
+
+2026-12-30 · A compromised management system can put the whole company at risk. Grant access per application, isolate troubleshooting from automated deployments, and let production systems enforce what each identity can do.
+
+[English](/posts/access-and-pam-en/) · [中文原文](/posts/access-and-pam/)
+
+---
+
 ### Why Do Agents and Models Report Different Vulnerabilities in the Same Code?
 
 2026-12-30 · When a finding disappears on a second review, trace each report back to the evidence. Explicit requirements help rule out false positives. Sampling changes that drew no alerts reveals where an old checklist missed new behavior.
