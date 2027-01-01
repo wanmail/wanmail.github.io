@@ -15,6 +15,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### How Can You Tell If an Account Is Being Misused?
+
+2027-01-01 · An attacker can use a signed-in client on the employee’s own device and network. Learn how to baseline resource access, correlate process and request logs, and distinguish unusual reads from account compromise and data theft.
+
+[English](/posts/identity-anomalies-en/) · [中文原文](/posts/identity-anomalies/)
+
+---
+
 ### From PKI to Federation: Trust Chains and Identity Exchange
 
 2027-01-01 · How can one Kubernetes service account access AWS and Google Cloud without long-lived keys? Follow the trust decisions and credential exchanges to see which permissions apply and when access ends.
