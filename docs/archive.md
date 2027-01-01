@@ -7,6 +7,14 @@ permalink: /archive/
 
 Browse technical articles by publication date. English editions appear first, with Chinese originals alongside them.
 
+### Using AI Agents to Manage Infrastructure Changes with Terraform
+
+2027-01-01 · An agent traces live resources back to Terraform, writes a focused change and reviews the production plan against staging results. A human approves the run, the platform applies it, and the agent checks whether the service improved.
+
+[English](/posts/agent-iac-ops-en/) · [中文原文](/posts/agent-iac-ops/)
+
+---
+
 ### From PKI to Federation: Trust Chains and Identity Exchange
 
 2027-01-01 · How can one Kubernetes service account access AWS and Google Cloud without long-lived keys? Follow the trust decisions and credential exchanges to see which permissions apply and when access ends.
