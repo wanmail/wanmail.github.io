@@ -18,7 +18,7 @@ As CI/CD takes over more production changes, engineers can influence production 
 
 ## 1. Two paths from an employee’s laptop to production
 
-In *Modern Network Architecture and Security Governance*, we looked at how to draw network boundaries around business functions. Apply the same principle here. Employees do their daily work in one zone. A build zone runs tests and produces artifacts. The management zone hosts gateways and controllers authorized to act on production resources. Depending on the risk, use separate networks, cloud accounts or clusters. Even with separate accounts, configure network connectivity and cross-account permissions independently.
+*Network Access Control from the Data Center to Kubernetes* describes how to draw network boundaries around business functions. Apply the same principle here. Employees do their daily work in one zone. A build zone runs tests and produces artifacts. The management zone hosts gateways and controllers authorized to act on production resources. Depending on the risk, use separate networks, cloud accounts or clusters. Even with separate accounts, configure network connectivity and cross-account permissions independently.
 
 Take an orders service. Engineers can view dashboards and submit code. On call, they can request access to diagnostic views in the production database. Figure 1 uses a pull model. The deployment system reads approved production configuration and updates the service. Laptops need no direct connection to the database, and test runners need no connection to the production cluster.
 
