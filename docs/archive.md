@@ -7,6 +7,14 @@ permalink: /archive/
 
 Browse technical articles by publication date. English editions appear first, with Chinese originals alongside them.
 
+### Using AI Agents to Check Security Baselines for Open Source Services
+
+2027-01-02 · Many open source services come with little security guidance. Define what the service must allow and forbid, have an agent trace those requirements through the deployed configuration and the matching source code, then test the resulting checks.
+
+[English](/posts/agent-baseline-checks-en/) · [中文原文](/posts/agent-baseline-checks/)
+
+---
+
 ### Designing an Agent Gateway with IAM
 
 2027-01-01 · A reporting task shows how an agent gateway authenticates callers, checks scope and user delegation, uses upstream credentials and audits MCP and API requests.
