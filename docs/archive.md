@@ -55,6 +55,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### How an Enterprise Agent Harness Manages Sessions, Tasks and Tool Calls
+
+2026-12-31 · An order investigation shows how an agent harness chooses context, assigns tools and keeps data access and execution separate across chats, subtasks and scheduled jobs.
+
+[English](/posts/agent-tool-governance-en/) · [中文原文](/posts/agent-tool-governance/)
+
+---
+
 ### Securing Workforce Access and the Management Plane
 
 2026-12-30 · A compromised management system can put the whole company at risk. Grant access per application, isolate troubleshooting from automated deployments, and let production systems enforce what each identity can do.
