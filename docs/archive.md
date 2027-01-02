@@ -71,6 +71,14 @@ Browse technical articles by publication date. English editions appear first, wi
 
 ---
 
+### How Agents Can Keep Reference Material Separate from Instructions
+
+2026-12-30 · An order investigation shows how a search snippet can turn into an unauthorized email request. Track the source of each input, check proposed tool calls and test what survives a session restart.
+
+[English](/posts/agent-input-security-en/) · [中文原文](/posts/agent-input-security/)
+
+---
+
 ### Why Do Agents and Models Report Different Vulnerabilities in the Same Code?
 
 2026-12-30 · When a finding disappears on a second review, trace each report back to the evidence. Explicit requirements help rule out false positives. Sampling changes that drew no alerts reveals where an old checklist missed new behavior.
